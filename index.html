@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mission Ridge snow forecast</title>
+<meta name="theme-color" content="#121a38">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ridge Snow">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
+<style>
+:root {
+  color-scheme: light;
+  --sky-0: #121a38;
+  --sky-1: #273768;
+  --sky-2: #5b5a94;
+  --glow: #eda48f;
+  --snow: #edf2f8;
+  --fresh: #ffffff;
+  --ink: #152033;
+  --ink-2: #5b6676;
+  --hair: #dfe6ee;
+  --axis: #b9c4d1;
+  --pole: #e2482d;
+  --s1: #257de0;
+  --s1-deep: #1b64be;
+  --s2: #f47230;
+  --seq-dark: #1757ac;
+  --seq-light: #6aabf1;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sign: "Barlow Condensed", "Avenir Next Condensed", "Arial Narrow", system-ui, sans-serif;
+  --col: 820px;
+  --pad: 18px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--snow); color: var(--ink); font: 16px/1.5 var(--sans); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+button, input { font: inherit; }
+img[hidden] { display: none !important; }
+button { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--s1); outline-offset: 2px; }
+.hero :focus-visible { outline-color: #fff; }
+
+/* ---------- Hero: live camera or dusk sky, weather, snow stake ---------- */
+.hero {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(180deg, var(--sky-0) 0%, var(--sky-1) 42%, var(--sky-2) 72%, var(--glow) 100%);
+}
+.cam, .shade { position: absolute; inset: 0; opacity: 0; transition: opacity .7s; }
+.cam { z-index: 0; }
+.cam img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
+.shade {
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(10,16,38,.78) 0%, rgba(10,16,38,.48) 34%, rgba(10,16,38,.36) 62%, rgba(10,16,38,.56) 100%);
+}
+.hero.has-cam .cam, .hero.has-cam .shade { opacity: 1; }
+.hero.has-cam .ridges { display: none; }
+.hero.has-cam .hero-in { text-shadow: 0 1px 12px rgba(8,12,30,.6); }
+#flakes { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 4; }
+.hero-in {
+  position: relative; z-index: 5; max-width: var(--col); margin: 0 auto;
+  padding: max(14px, env(safe-area-inset-top)) max(var(--pad), env(safe-area-inset-right)) 0 max(var(--pad), env(safe-area-inset-left));
+}
+.bar { display: flex; gap: 10px; align-items: center; min-height: 44px; }
+.bar .grow { flex: 1 1 auto; }
+.tagline { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; color: rgba(255,255,255,.85); }
+.tagline svg, .pill svg { width: 16px; height: 16px; flex: 0 0 auto; }
+.pill {
+  min-width: 0; height: 44px; padding: 0 15px 0 10px; border-radius: 22px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 4px; font-weight: 600; font-size: 15px; color: #fff;
+  background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.34);
+}
+.pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pill[hidden], .tagline[hidden] { display: none; }
+.btn {
+  flex: 0 0 auto; height: 44px; padding: 0 16px; color: var(--sky-0); background: #fff;
+  border: 0; border-radius: 22px; font-weight: 600; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px; text-shadow: none;
+}
+.btn svg { width: 16px; height: 16px; }
+.btn[aria-busy="true"] svg { animation: spin 0.9s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.camform {
+  margin-top: 12px; padding: 14px; text-shadow: none;
+  background: rgba(18,26,56,.72); border: 1px solid rgba(255,255,255,.22); border-radius: 14px;
+  display: grid; gap: 10px;
+}
+.camform[hidden] { display: none; }
+.camform label { font-size: 13px; color: rgba(255,255,255,.85); display: grid; gap: 4px; }
+.camform input {
+  height: 44px; padding: 0 10px; border-radius: 8px; width: 100%;
+  border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.1); color: #fff;
+}
+.camform .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.camform .hint { font-size: 13px; color: rgba(255,255,255,.8); margin: 0; flex: 1 1 180px; }
+
+.head { margin-top: 20px; display: flex; align-items: center; gap: 14px; }
+.head > div { min-width: 0; }
+.badge {
+  flex: 0 0 auto; width: 62px; height: 62px; border-radius: 16px; background: #fff;
+  display: grid; place-items: center; overflow: hidden; box-shadow: 0 6px 18px rgba(8,12,30,.35);
+}
+.badge img { width: 44px; height: 44px; object-fit: contain; display: block; }
+.mono::after { content: attr(data-mono); font: 700 22px/1 var(--sign); color: var(--sky-1); letter-spacing: .02em; text-shadow: none; }
+h1 { margin: 0; font: 700 clamp(34px, 9.4vw, 64px)/0.95 var(--sign); letter-spacing: 0.005em; text-wrap: balance; }
+.where { margin: 8px 0 0; color: rgba(255,255,255,.85); font-size: 15px; line-height: 1.35; text-wrap: balance; }
+
+.total { margin-top: 20px; display: flex; align-items: center; gap: 16px; }
+.big { margin: 0; flex: 0 0 auto; display: flex; align-items: baseline; gap: 6px; line-height: 1; }
+.big .num { font: 700 clamp(76px, 21vw, 112px)/0.85 var(--sign); }
+.big .unit { font: 600 26px/1 var(--sign); }
+.total p { margin: 0; }
+.total .lbl { font-size: 16px; font-weight: 600; line-height: 1.3; text-wrap: balance; }
+.total .more { margin-top: 4px; font-size: 14px; line-height: 1.35; color: rgba(255,255,255,.88); }
+
+.cams { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+.cams button, .cams a {
+  height: 40px; padding: 0 13px; border-radius: 20px; cursor: pointer; text-shadow: none;
+  display: inline-flex; align-items: center; gap: 6px; text-decoration: none; white-space: nowrap;
+  font: 600 12.5px/1 var(--sans); color: #fff; background: rgba(10,16,38,.58); border: 1px solid rgba(255,255,255,.3);
+}
+.cams button[aria-pressed="true"] { background: #fff; color: var(--sky-0); border-color: #fff; }
+.cams .live { width: 7px; height: 7px; border-radius: 50%; background: #ff5a4d; }
+.cams .off { opacity: .85; border-style: dashed; }
+.cams:empty { display: none; }
+.camnote { margin: 0; font-size: 13px; line-height: 1.3; color: rgba(255,255,255,.9); }
+.camnote:empty { display: none; }
+.camnote a { color: #fff; font-weight: 600; text-underline-offset: 3px; display: inline-block; padding: 12px 0; }
+
+.scene { position: relative; height: 206px; margin-top: 4px; z-index: 2; }
+.scene > svg.ridges { position: absolute; left: 0; bottom: 26px; width: 100%; height: 150px; display: block; }
+.ground { position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: var(--snow); }
+.stake-wrap {
+  position: absolute; bottom: 26px; height: 150px; width: 0;
+  left: max(74px, calc(50% - var(--col) / 2 + 74px));
+}
+.stake { position: absolute; left: -5px; bottom: 0; width: 10px; height: 150px; border-radius: 5px 5px 0 0; }
+.stake-wrap .tick {
+  position: absolute; right: 12px; transform: translateY(50%);
+  font: 600 14px/1 var(--sign); color: rgba(255,255,255,.94); white-space: nowrap; text-shadow: 0 1px 2px rgba(18,26,56,.6);
+}
+.stake-wrap .tick::after {
+  content: ""; position: absolute; left: calc(100% + 3px); top: 50%; width: 5px; height: 1px; background: rgba(255,255,255,.8);
+}
+.fresh {
+  position: absolute; left: 0; right: 0; bottom: 26px; height: 0; background: var(--fresh); z-index: 3;
+  transition: height 1.6s cubic-bezier(.2,.7,.2,1);
+}
+.fresh.none { visibility: hidden; }
+.fresh > svg { position: absolute; left: 0; right: 0; top: -13px; width: 100%; height: 14px; display: block; }
+.fresh .clip { position: absolute; inset: 0; overflow: hidden; }
+.fresh .clip .stake-wrap { bottom: 0; }
+.fresh .clip .stake { opacity: .3; }
+.fresh .clip .tick { color: var(--ink-2); text-shadow: none; }
+.fresh .clip .tick::after { background: var(--axis); }
+.fresh .tag {
+  position: absolute; top: -40px; left: max(92px, calc(50% - var(--col) / 2 + 92px));
+  padding: 5px 9px; border-radius: 6px; background: var(--ink); color: #fff; font: 600 15px/1 var(--sign); white-space: nowrap;
+}
+.fresh .tag::before {
+  content: ""; position: absolute; left: -5px; top: 50%; margin-top: -5px;
+  border: 5px solid transparent; border-left: 0; border-right-color: var(--ink);
+}
+
+/* ---------- Body ---------- */
+main {
+  max-width: var(--col); margin: 0 auto;
+  padding: 4px max(var(--pad), env(safe-area-inset-right)) 40px max(var(--pad), env(safe-area-inset-left));
+}
+
+/* other mountains, by state or province */
+.switch-cap { margin: 0 0 8px; font: 600 13px/1.3 var(--sans); color: var(--ink-2); }
+.regions { display: flex; gap: 6px; }
+.regions button {
+  position: relative; flex: 1 1 0; min-width: 0; height: 46px; padding: 0 6px; border-radius: 12px; cursor: pointer;
+  border: 1px solid var(--hair); background: #fff; color: var(--ink); font: 600 15px/1 var(--sans);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.regions button[aria-expanded="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.regions .full { display: none; }
+.regions button.here::after {
+  content: ""; position: absolute; top: 7px; right: 8px; width: 7px; height: 7px; border-radius: 50%; background: var(--s1);
+}
+.mtns { margin-top: 8px; padding: 12px; background: #fff; border: 1px solid var(--hair); border-radius: 16px; }
+.mtns[hidden] { display: none; }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.tile {
+  width: 100%; height: 100%; min-height: 58px; padding: 8px; border: 0; border-radius: 12px; cursor: pointer;
+  display: flex; align-items: center; gap: 9px; text-align: left; background: #f3f6fa; color: var(--ink);
+}
+.tile .disc {
+  flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; background: #fff; border: 1px solid var(--hair);
+  display: grid; place-items: center; overflow: hidden;
+}
+.tile .disc img { width: 24px; height: 24px; object-fit: contain; display: block; }
+.tile .disc.mono::after { font-size: 15px; }
+.tile .tx { min-width: 0; }
+.tile b { display: block; font-weight: 600; font-size: 14px; line-height: 1.2; }
+.tile small { display: block; margin-top: 2px; font-size: 12px; line-height: 1.2; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tile[aria-current="true"] { background: #fff; box-shadow: inset 0 0 0 2px var(--s1); }
+.else { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 8px; }
+.link {
+  min-height: 44px; padding: 0; border: 0; background: none; cursor: pointer;
+  font: 600 14px/1 var(--sans); color: var(--s1-deep); text-decoration: underline; text-underline-offset: 3px;
+}
+.coords { margin-top: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.coords[hidden] { display: none; }
+.coords label { font-size: 13px; color: var(--ink-2); display: grid; gap: 4px; }
+.coords label.wide, .coords .row { grid-column: 1 / -1; }
+.coords input { height: 44px; padding: 0 10px; border-radius: 8px; width: 100%; border: 1px solid var(--axis); background: #fff; color: var(--ink); }
+.coords .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.coords .hint { margin: 0; font-size: 13px; color: var(--ink-2); flex: 1 1 180px; }
+.coords .btn, .alert .btn { background: var(--ink); color: #fff; }
+
+.status { margin: 14px 0 0; font-size: 13px; color: var(--ink-2); min-height: 20px; }
+.alert {
+  margin: 14px 0 0; padding: 14px 16px; border-radius: 12px;
+  background: #fff; border: 1px solid var(--hair); border-left: 4px solid #dc3c3d;
+}
+.alert[hidden] { display: none; }
+.alert p { margin: 0 0 10px; }
+.now { margin: 14px 0 0; font-size: 17px; line-height: 1.45; text-wrap: pretty; }
+.now strong { font-weight: 650; }
+
+/* chart panels */
+.panel { margin-top: 16px; padding: 18px 16px 12px; background: #fff; border: 1px solid var(--hair); border-radius: 18px; }
+.panel h2 { margin: 0; font: 600 24px/1.1 var(--sign); letter-spacing: 0.01em; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; margin-top: 12px; }
+.stats:empty { display: none; }
+.stat b { display: block; font: 700 40px/0.95 var(--sign); color: var(--ink); white-space: nowrap; }
+.stat b small { margin-left: 4px; font: 600 18px/1 var(--sign); }
+.stat span { display: flex; align-items: center; gap: 6px; margin-top: 5px; font-size: 13px; line-height: 1.3; color: var(--ink-2); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+.legend:empty { display: none; }
+.legend li { display: inline-flex; align-items: center; gap: 6px; }
+.key-line { flex: 0 0 auto; width: 16px; height: 3px; border-radius: 2px; }
+.key-line.thin { height: 2px; }
+.key-box { flex: 0 0 auto; width: 11px; height: 11px; border-radius: 3px; }
+.legend.models { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 18px; }
+.legend.models li { display: flex; gap: 7px; min-width: 0; }
+.legend.models .nm { flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.legend.models b { color: var(--ink); font-weight: 650; font-variant-numeric: tabular-nums; }
+.chart { position: relative; margin-top: 12px; }
+.chart svg { display: block; width: 100%; touch-action: pan-y; outline-offset: 4px; border-radius: 4px; }
+.chart svg text { font: 11.5px var(--sans); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.chart svg text.day { fill: var(--ink); font-weight: 600; font-size: 12px; }
+.chart svg text.val { fill: var(--ink); font-weight: 700; font-size: 13px; }
+.chart svg text.onpill { fill: #fff; font-weight: 700; font-size: 13px; }
+.cap { margin: 6px 0 2px; font-size: 12.5px; line-height: 1.4; color: var(--ink-2); }
+.cap a { color: inherit; }
+.empty { margin: 10px 0 8px; font-size: 14px; color: var(--ink-2); }
+.tip {
+  position: absolute; top: 0; left: 0; z-index: 2; pointer-events: none;
+  min-width: 120px; max-width: 230px; padding: 8px 10px;
+  background: var(--ink); color: #fff; border-radius: 10px; font-size: 12.5px; line-height: 1.35;
+}
+.tip[hidden] { display: none; }
+.tip-t { color: rgba(255,255,255,.75); margin-bottom: 3px; }
+.tip-r { display: flex; align-items: center; gap: 7px; white-space: nowrap; }
+.tip-r b { font-weight: 650; font-size: 13.5px; }
+.tip-r span.l { color: rgba(255,255,255,.75); }
+.tip-r i { flex: 0 0 auto; width: 10px; height: 2px; border-radius: 1px; }
+.tip-n { color: rgba(255,255,255,.75); white-space: normal; margin-top: 2px; }
+
+.filters { margin: 30px 0 0; }
+.filters h2 { margin: 0 0 8px; font: 600 26px/1.1 var(--sign); }
+.seg { display: flex; padding: 3px; gap: 2px; background: #dde5ef; border-radius: 13px; max-width: 420px; }
+.seg label { position: relative; flex: 1 1 0; }
+.seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.seg span { display: block; padding: 12px 4px; border-radius: 10px; text-align: center; font-size: 14px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
+.seg input:checked + span { background: #fff; color: var(--ink); }
+.seg input:focus-visible + span { outline: 2px solid var(--s1); outline-offset: 1px; }
+
+.stale .chart, .stale .stats, .stale .now { opacity: .45; transition: opacity .2s; }
+main.nodata > :not(.status):not(.alert):not(.switch) { display: none; }
+body:has(main.nodata) .total { visibility: hidden; }
+
+details.panel { padding-bottom: 14px; }
+details summary { cursor: pointer; font: 600 22px/1.4 var(--sign); padding: 6px 0; }
+.scroll { margin-top: 12px; max-height: 440px; overflow: auto; border: 1px solid var(--hair); border-radius: 8px; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+caption { text-align: left; padding: 10px 10px 6px; font-weight: 600; }
+th, td { padding: 7px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--hair); }
+th:first-child, td:first-child, th.t, td.t { text-align: left; }
+thead th { position: sticky; top: 0; background: #f6f8fb; color: var(--ink-2); font-weight: 600; }
+tr.newday td { border-top: 2px solid var(--axis); }
+td small { display: block; color: var(--ink-2); font-size: 12px; white-space: normal; }
+
+footer {
+  max-width: var(--col); margin: 0 auto; font-size: 13px; color: var(--ink-2);
+  padding: 0 max(var(--pad), env(safe-area-inset-right)) max(48px, env(safe-area-inset-bottom)) max(var(--pad), env(safe-area-inset-left));
+}
+footer p { margin: 0 0 8px; max-width: 68ch; }
+footer a { color: inherit; }
+footer .link { font-size: 13px; }
+
+@media (min-width: 620px) {
+  .regions .abbr { display: none; }
+  .regions .full { display: inline; }
+  .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .legend.models { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 760px) {
+  :root { --pad: 28px; }
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .panel { padding: 22px 22px 14px; }
+  .stat b { font-size: 46px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 300px)); }
+}
+@media (max-width: 359px) {
+  .big .num { font-size: 66px; }
+  .total { gap: 12px; }
+  .seg span { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fresh, .cam, .shade { transition: none; }
+  .btn[aria-busy="true"] svg { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="hero">
+  <div class="cam" aria-hidden="true"><img id="camImg" alt=""></div>
+  <div class="shade" aria-hidden="true"></div>
+  <canvas id="flakes" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="bar">
+      <button class="pill" id="goHome" type="button" hidden>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>
+        <span id="goHomeText">Back to home</span>
+      </button>
+      <span class="tagline" id="homeTag">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7.5L8 2.5l6 5"/><path d="M4 6.5V13h8V6.5"/></svg>
+        Home mountain
+      </span>
+      <span class="grow"></span>
+      <button class="btn" id="refresh" type="button">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.5 2v3h-3"/></svg>
+        <span id="refreshText">Refresh</span>
+      </button>
+    </div>
+
+    <form class="camform" id="camForm" hidden>
+      <label>Camera link for this mountain
+        <input id="camUrl" type="text" inputmode="url" placeholder="YouTube live link or webcam image address" autocomplete="off">
+      </label>
+      <div class="row">
+        <button class="btn" type="submit">Save camera</button>
+        <button class="btn" type="button" id="camClear">Remove</button>
+        <p class="hint" id="camHint">Paste the resort’s YouTube live link, or the address of a webcam image.</p>
+      </div>
+    </form>
+
+    <div class="head">
+      <span class="badge" id="badge"><img id="badgeImg" alt=""></span>
+      <div>
+        <h1 id="name">Mission Ridge</h1>
+        <p class="where" id="where">Loading the forecast…</p>
+      </div>
+    </div>
+
+    <div class="total">
+      <p class="big"><span class="num" id="heroNum">–</span><span class="unit">in</span></p>
+      <div>
+        <p class="lbl" id="heroLbl">of new snow</p>
+        <p class="more" id="heroMore"></p>
+      </div>
+    </div>
+
+    <div class="cams" id="cams"></div>
+    <p class="camnote" id="camNote"></p>
+  </div>
+
+  <div class="scene" aria-hidden="true">
+    <svg class="ridges" viewBox="0 0 1000 150" preserveAspectRatio="none">
+      <path fill="#8480b3" d="M0,60 L60,30 L130,50 L210,0 L270,28 L340,6 L420,40 L500,14 L570,44 L650,2 L720,30 L800,10 L870,38 L940,16 L1000,42 L1000,150 L0,150Z"/>
+      <path fill="#4a5490" d="M0,95 L80,62 L150,82 L240,40 L320,78 L400,54 L480,88 L560,48 L640,84 L730,44 L820,80 L900,58 L1000,88 L1000,150 L0,150Z"/>
+      <path fill="#27325f" d="M0,116 L120,98 L260,112 L400,94 L540,110 L700,96 L850,112 L1000,100 L1000,150 L0,150Z"/>
+    </svg>
+    <div class="ground"></div>
+    <div class="stake-wrap" id="stakeWrap"><div class="stake" id="stake"></div></div>
+    <div class="fresh none" id="fresh">
+      <svg viewBox="0 0 1000 14" preserveAspectRatio="none"><path fill="#fff" d="M0,14 L0,8 C80,2 150,12 240,7 C330,2 400,11 500,6 C600,1 680,12 780,7 C860,3 930,10 1000,5 L1000,14Z"/></svg>
+      <div class="clip"><div class="stake-wrap" id="ghostWrap"><div class="stake" id="ghost"></div></div></div>
+      <span class="tag" id="freshTag"></span>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="nodata">
+  <section class="switch" id="switch" aria-labelledby="switchCap">
+    <h2 class="switch-cap" id="switchCap">Other mountains, by state or province</h2>
+    <div class="regions" id="regions"></div>
+    <div class="mtns" id="mtns" hidden>
+      <ul class="tiles" id="tiles"></ul>
+      <div class="else">
+        <button type="button" class="link" id="useGeo">Use my location</button>
+        <button type="button" class="link" id="useCoords">Enter coordinates</button>
+      </div>
+      <form class="coords" id="custom" hidden>
+        <label class="wide">Name
+          <input id="cName" type="text" maxlength="40" placeholder="Backcountry trailhead" autocomplete="off">
+        </label>
+        <label>Latitude
+          <input id="cLat" type="text" inputmode="decimal" placeholder="47.2770" required>
+        </label>
+        <label>Longitude
+          <input id="cLon" type="text" inputmode="decimal" placeholder="-120.4205" required>
+        </label>
+        <div class="row">
+          <button class="btn" type="submit">Show forecast</button>
+          <p class="hint" id="cHint">Longitudes in North America are negative.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="alert" id="alert" role="alert" hidden>
+    <p id="alertText"></p>
+    <button class="btn" id="retry" type="button">Try again</button>
+  </div>
+
+  <p class="now" id="now"></p>
+
+  <section class="panel" id="pDays">
+    <h2>Snow by riding day</h2>
+    <div class="stats" id="dayStats"></div>
+    <ul class="legend">
+      <li><span class="key-box" style="background:var(--seq-dark)"></span>Overnight, fresh at first chair</li>
+      <li><span class="key-box" style="background:var(--seq-light)"></span>While lifts spin, 9 AM to 4 PM</li>
+    </ul>
+    <div class="chart" id="cDays"></div>
+    <p class="cap">Overnight counts from 4 PM the day before to 9 AM.</p>
+  </section>
+
+  <div class="filters">
+    <h2>Hour by hour</h2>
+    <div class="seg" role="radiogroup" aria-label="Time range for the charts below">
+      <label><input type="radio" name="range" value="24"><span>24 hours</span></label>
+      <label><input type="radio" name="range" value="48"><span>48 hours</span></label>
+      <label><input type="radio" name="range" value="72" checked><span>72 hours</span></label>
+      <label><input type="radio" name="range" value="168"><span>7 days</span></label>
+    </div>
+  </div>
+
+  <section class="panel">
+    <h2>Snowfall</h2>
+    <div class="stats" id="snowStats"></div>
+    <div class="chart" id="cSnow"></div>
+    <p class="cap" id="snowSub"></p>
+  </section>
+
+  <section class="panel" id="pModels">
+    <h2 id="modelTitle">NOAA and other models</h2>
+    <div class="stats" id="modelStats"></div>
+    <ul class="legend models" id="modelLegend"></ul>
+    <div class="chart" id="cModels"></div>
+    <p class="cap"><span id="modelSub"></span> Model data by <a href="https://open-meteo.com/">Open-Meteo.com</a>.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Temperature</h2>
+    <div class="stats" id="tempStats"></div>
+    <ul class="legend">
+      <li><span class="key-line" style="background:var(--s1)"></span>Air temperature</li>
+      <li><span class="key-line thin" style="background:var(--s2)"></span>Feels like, with wind chill</li>
+    </ul>
+    <div class="chart" id="cTemp"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Wind</h2>
+    <div class="stats" id="windStats"></div>
+    <ul class="legend">
+      <li><span class="key-line" style="background:var(--s1)"></span>Sustained wind</li>
+      <li><span class="key-line thin" style="background:var(--s2)"></span>Gusts</li>
+    </ul>
+    <div class="chart" id="cWind"></div>
+    <p class="cap">Strong gusts are what put upper lifts on hold.</p>
+  </section>
+
+  <section class="panel" id="pLevel">
+    <h2 id="levelTitle">Snow level</h2>
+    <div class="stats" id="levelStats"></div>
+    <ul class="legend">
+      <li><span class="key-box" style="background:rgba(37,125,224,.22)"></span><span id="levelKey">Snow falls above the line</span></li>
+    </ul>
+    <div class="chart" id="cLevel"></div>
+    <p class="cap" id="levelSub"></p>
+  </section>
+
+  <details class="panel" id="tables">
+    <summary>Forecast as a table</summary>
+    <div class="scroll"><table id="tDays"></table></div>
+    <div class="scroll"><table id="tModels"></table></div>
+    <div class="scroll"><table id="tHours"></table></div>
+  </details>
+</main>
+
+<footer>
+  <p>For mountains in the United States the forecast comes live from the National Weather Service (NOAA) at <a href="https://www.weather.gov/documentation/services-web-api">api.weather.gov</a>: the hourly forecast for temperature, wind and sky, and the gridded forecast for snowfall, gusts and snow level.</p>
+  <p>NOAA does not forecast for Canada. Mountains in British Columbia use Environment Canada’s GEM model instead, by way of <a href="https://open-meteo.com/">Open-Meteo.com</a>, with snow depth figured at 10 inches of snow per inch of water.</p>
+  <p>The other models also come through Open-Meteo.com (licence CC BY 4.0). They report snow as its water content. This page converts that to depth with the same snow-to-water ratio as the main forecast, so the lines differ only in how much snow each model expects. Global models smooth out the terrain and often run low for a ridge-top point.</p>
+  <p>This is an unofficial page with no tie to any resort. Logos, names and camera images belong to each resort and load from their own sites and YouTube streams.</p>
+  <p><button type="button" class="link" id="camEdit">Change the camera link for this mountain</button></p>
+  <p><a id="noaaLink" href="https://forecast.weather.gov/">Open NOAA’s own forecast page for this spot</a>, including any winter storm warnings.</p>
+  <p>NOAA issues snowfall as totals over blocks of several hours, usually six. This page spreads each block evenly across its hours, so treat hour-level snowfall as timing guidance. Each forecast is for one grid cell and its elevation, which can differ from the summit or base. Points for mountains other than Mission Ridge are approximate.</p>
+</footer>
+
+<script>
+(function () {
+'use strict';
+
+/* ------------------------------------------------------------------ *
+ * Mountains. HOME is what the page opens on. Each entry is
+ * [name, latitude, longitude, website, options]. Points are roughly
+ * mid-mountain; the forecast snaps each one to its grid cell.
+ * ------------------------------------------------------------------ */
+var HOME = 'Mission Ridge';
+var REGIONS = [
+  { abbr: 'WA', name: 'Washington', list: [
+    ['Mission Ridge', 47.2770, -120.4205, 'missionridge.com', { sub: 'Home', logo: 'https://www.missionridge.com/wp-content/uploads/2023/09/MR_new_favicon-500x500.png' }],
+    ['Stevens Pass', 47.7447, -121.0889, 'stevenspass.com'],
+    ['Alpental', 47.4390, -121.4330, 'summitatsnoqualmie.com', { sub: 'Snoqualmie' }],
+    ['Summit West', 47.4205, -121.4200, 'summitatsnoqualmie.com', { sub: 'Snoqualmie' }],
+    ['Summit Central', 47.4075, -121.4140, 'summitatsnoqualmie.com', { sub: 'Snoqualmie' }],
+    ['Silver Fir', 47.4000, -121.4075, 'summitatsnoqualmie.com', { sub: 'Snoqualmie' }],
+    ['Summit East', 47.3900, -121.4020, 'summitatsnoqualmie.com', { sub: 'Snoqualmie' }],
+    ['Crystal Mountain', 46.9319, -121.4896, 'crystalmountainresort.com'],
+    ['White Pass', 46.6369, -121.3914, 'skiwhitepass.com'],
+    ['Mt. Baker', 48.8572, -121.6647, 'mtbaker.us'],
+    ['Leavenworth Ski Hill', 47.6153, -120.6639, 'skileavenworth.com'],
+    ['Loup Loup', 48.3939, -119.9117, 'skitheloup.org'],
+    ['49 Degrees North', 48.3017, -117.5633, 'ski49n.com'],
+    ['Mt. Spokane', 47.9220, -117.1040, 'mtspokane.com'],
+    ['Bluewood', 46.0828, -117.8511, 'bluewood.com'],
+    ['Hurricane Ridge', 47.9694, -123.4983, 'hurricaneridge.com']
+  ]},
+  { abbr: 'OR', name: 'Oregon', list: [
+    ['Mt. Hood Meadows', 45.3314, -121.6647, 'skihood.com'],
+    ['Timberline', 45.3311, -121.7106, 'timberlinelodge.com'],
+    ['Mt. Hood Skibowl', 45.2985, -121.7755, 'skibowl.com'],
+    ['Mt. Bachelor', 43.9900, -121.6840, 'mtbachelor.com'],
+    ['Hoodoo', 44.4081, -121.8703, 'skihoodoo.com'],
+    ['Willamette Pass', 43.6003, -122.0372, 'willamettepass.ski'],
+    ['Anthony Lakes', 44.9628, -118.2342, 'anthonylakes.com'],
+    ['Mt. Ashland', 42.0811, -122.7072, 'mtashland.com']
+  ]},
+  { abbr: 'ID', name: 'Idaho', list: [
+    ['Schweitzer', 48.3681, -116.6231, 'schweitzer.com'],
+    ['Silver Mountain', 47.4980, -116.1160, 'silvermt.com'],
+    ['Lookout Pass', 47.4558, -115.6978, 'skilookout.com'],
+    ['Brundage', 45.0042, -116.1556, 'brundage.com'],
+    ['Tamarack', 44.6711, -116.1231, 'tamarackidaho.com'],
+    ['Bogus Basin', 43.7639, -116.1028, 'bogusbasin.org'],
+    ['Sun Valley', 43.6620, -114.3950, 'sunvalley.com']
+  ]},
+  { abbr: 'MT', name: 'Montana', list: [
+    ['Whitefish', 48.4920, -114.3490, 'skiwhitefish.com'],
+    ['Blacktail Mountain', 48.0120, -114.3650, 'blacktailmountain.com'],
+    ['Montana Snowbowl', 47.0144, -113.9981, 'montanasnowbowl.com'],
+    ['Discovery', 46.2494, -113.2389, 'skidiscovery.com'],
+    ['Lost Trail', 45.6931, -113.9500, 'losttrail.com'],
+    ['Great Divide', 46.7531, -112.3131, 'skigd.com'],
+    ['Showdown', 46.8400, -110.6989, 'showdownmontana.com'],
+    ['Bridger Bowl', 45.8172, -110.8967, 'bridgerbowl.com'],
+    ['Big Sky', 45.2830, -111.4150, 'bigskyresort.com'],
+    ['Red Lodge', 45.1906, -109.3364, 'redlodgemountain.com']
+  ]},
+  { abbr: 'BC', name: 'British Columbia', ca: true, list: [
+    ['Whistler Blackcomb', 50.0700, -122.9480, 'whistlerblackcomb.com'],
+    ['Cypress Mountain', 49.3958, -123.2044, 'cypressmountain.com'],
+    ['Grouse Mountain', 49.3797, -123.0822, 'grousemountain.com'],
+    ['Mt. Seymour', 49.3672, -122.9481, 'mtseymour.ca'],
+    ['Sasquatch Mountain', 49.3806, -121.9361, 'sasquatchmountain.ca'],
+    ['Manning Park', 49.0640, -120.9020, 'manningpark.com'],
+    ['Mount Washington', 49.7417, -125.3011, 'mountwashington.ca'],
+    ['Apex', 49.3908, -119.9050, 'apexresort.com'],
+    ['Big White', 49.7222, -118.9292, 'bigwhite.com'],
+    ['SilverStar', 50.3583, -119.0611, 'skisilverstar.com'],
+    ['Sun Peaks', 50.8833, -119.8861, 'sunpeaksresort.com'],
+    ['Revelstoke', 50.9550, -118.1200, 'revelstokemountainresort.com'],
+    ['Kicking Horse', 51.2950, -117.0680, 'kickinghorseresort.com'],
+    ['Red Mountain', 49.1040, -117.8300, 'redresort.com'],
+    ['Whitewater', 49.4431, -117.1458, 'skiwhitewater.com'],
+    ['Fernie', 49.4610, -115.0950, 'skifernie.com'],
+    ['Kimberley', 49.6875, -116.0047, 'skikimberley.com'],
+    ['Panorama', 50.4603, -116.2383, 'panoramaresort.com']
+  ]}
+];
+
+/* Resort cameras. Mission Ridge streams its cams on YouTube; the page shows the stream's
+   live still, which YouTube refreshes every few minutes. When a resort restarts a stream
+   its id changes: use the + button on the page to paste the new link. */
+var CAMS = {
+  'Mission Ridge': [
+    { name: 'Mimi', note: 'base area', yt: 'TERghSgEi_o' },
+    { name: 'Midway', note: 'mid-mountain', yt: 'AlJPPPl1yIw' },
+    { name: 'Sunspot', note: 'summit', yt: '28Vhz4mcM64' }
+  ]
+};
+var CAM_KEY = 'snowstake.cams.v1';
+
+var API = 'https://api.weather.gov';
+var OM = 'https://api.open-meteo.com/v1/forecast';
+/* Other forecast models, fetched through Open-Meteo. Each keeps its colour for good.
+   ids are tried in order, so a renamed model still loads. */
+var MODELS = [
+  { key: 'ecmwf', name: 'ECMWF', who: 'European Centre', color: '#f47230', ids: ['ecmwf_ifs', 'ecmwf_ifs025'] },
+  { key: 'gfs',   name: 'GFS',   who: 'NOAA global model', color: '#00b894', ids: ['ncep_gfs_global', 'gfs_global', 'ncep_gfs_seamless', 'gfs_seamless'] },
+  { key: 'nbm',   name: 'NBM',   who: 'NOAA blend of models', color: '#f2a600', ids: ['ncep_nbm_conus'] },
+  { key: 'hrrr',  name: 'HRRR',  who: 'NOAA short range, 48 hours', color: '#ee7fac', ids: ['ncep_hrrr_conus', 'gfs_hrrr'] },
+  { key: 'gem',   name: 'GEM',   who: 'Environment Canada', color: '#008a17', ids: ['cmc_gem_seamless', 'gem_seamless'] },
+  { key: 'icon',  name: 'ICON',  who: 'German Weather Service', color: '#6a4ce2', ids: ['dwd_icon_global', 'icon_global', 'icon_seamless'] },
+  { key: 'ukmo',  name: 'UKMO',  who: 'UK Met Office', color: '#ec4647', ids: ['ukmo_global_deterministic_10km', 'ukmo_seamless'] }
+];
+var STALE_MS = 10 * 60 * 1000;
+var C = { s1: '#257de0', s2: '#f47230', dark: '#1757ac', light: '#6aabf1', ink: '#152033', ink2: '#5b6676', grid: '#e9eef4', axis: '#c3ccd7' };
+var LONG_DAY = { Sun: 'Sunday', Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday' };
+var REDUCED = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+var state = { spot: null, data: null, models: undefined, days: [], range: 72, loadId: 0, lastLoad: 0, loading: false, open: null };
+var $ = function (id) { return document.getElementById(id); };
+
+/* ---------------- small helpers ---------------- */
+function el(tag, attrs) {
+  var e = document.createElement(tag), i, k;
+  if (attrs) for (k in attrs) {
+    if (k === 'text') e.textContent = attrs[k];
+    else if (k === 'class') e.className = attrs[k];
+    else e.setAttribute(k, attrs[k]);
+  }
+  for (i = 2; i < arguments.length; i++) {
+    var c = arguments[i];
+    if (c == null) continue;
+    e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+  }
+  return e;
+}
+var NS = 'http://www.w3.org/2000/svg';
+function sv(tag, attrs, parent, text) {
+  var e = document.createElementNS(NS, tag), k;
+  for (k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function isNum(v) { return typeof v === 'number' && isFinite(v); }
+function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+
+function fIn(v) {              // inches of snow
+  if (!isNum(v) || v < 0.05) return '0';
+  if (v < 10) return String(Math.round(v * 10) / 10);
+  return String(Math.round(v));
+}
+function fInt(v) { return isNum(v) ? String(Math.round(v)) : 'n/a'; }
+function fFt(v) { return isNum(v) ? (Math.round(v / 100) * 100).toLocaleString('en-US') : 'n/a'; }
+function hourLabel(hr) { var h = hr % 12 || 12; return h + (hr < 12 ? ' AM' : ' PM'); }
+function when(h) { return h.dow + ' ' + hourLabel(h.hr); }
+function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+/* flatten the mountain list */
+var FLAT = [], HOME_SPOT = null;
+REGIONS.forEach(function (rg) {
+  rg.spots = rg.list.map(function (s) {
+    var o = s[4] || {};
+    var sp = { name: s[0], lat: s[1], lon: s[2], domain: s[3], logo: o.logo, sub: o.sub, region: rg.name, abbr: rg.abbr, ca: !!rg.ca, slug: slug(s[0]), rg: rg };
+    FLAT.push(sp);
+    if (sp.name === HOME) HOME_SPOT = sp;
+    return sp;
+  });
+});
+if (!HOME_SPOT) HOME_SPOT = FLAT[0];
+
+/* ---------------- time in the mountain's own zone ---------------- */
+function tzTools(tz) {
+  var opt = { hourCycle: 'h23', weekday: 'short', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric' }, fmt, clockFmt;
+  try {
+    fmt = new Intl.DateTimeFormat('en-US', Object.assign({ timeZone: tz }, opt));
+    clockFmt = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' });
+  } catch (e) {
+    fmt = new Intl.DateTimeFormat('en-US', opt);
+    clockFmt = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit' });
+  }
+  function parts(t) {
+    var o = {};
+    fmt.formatToParts(new Date(t)).forEach(function (x) { o[x.type] = x.value; });
+    return { hr: (+o.hour) % 24, dow: o.weekday, key: o.year + '-' + o.month + '-' + o.day, md: o.month + '/' + o.day };
+  }
+  return {
+    parts: parts,
+    clock: function (t) { return clockFmt.format(new Date(t)); },
+    row: function (t) {                       // one forecast hour, with the riding day it belongs to
+      var p = parts(t), ride = p.hr >= 16 ? parts(t + 10 * 3600000) : p;   // snow after 4 PM belongs to tomorrow's first chair
+      return { t: t, hr: p.hr, dow: p.dow, key: p.key, rideKey: ride.key, rideDow: ride.dow, rideMd: ride.md,
+               part: (p.hr >= 9 && p.hr < 16) ? 'day' : 'night' };
+    }
+  };
+}
+
+/* ---------------- NOAA fetch and parsing ---------------- */
+async function getJSON(url) {
+  var lastErr;
+  for (var i = 0; i < 3; i++) {
+    try {
+      var r = await fetch(url, { cache: 'no-store' });
+      if (r.ok) return await r.json();
+      if (r.status === 404 || r.status === 400) { var e = new Error('notfound'); e.fatal = true; throw e; }
+      lastErr = new Error('NOAA answered with error ' + r.status);
+    } catch (err) {
+      if (err.fatal) throw err;
+      lastErr = err;
+    }
+    await sleep(700 * (i + 1));
+  }
+  throw lastErr;
+}
+function durHours(d) {          // ISO 8601 duration such as PT6H, P1D, P1DT6H
+  var m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?)?$/.exec(d || '');
+  if (!m) return 1;
+  return Math.max(1, (+m[1] || 0) * 24 + (+m[2] || 0) + Math.round((+m[3] || 0) / 60));
+}
+function conv(v, uom, kind) {
+  if (!isNum(v)) return null;
+  var u = String(uom || '');
+  if (kind === 'len_in') return /:mm$/.test(u) ? v / 25.4 : /:cm$/.test(u) ? v / 2.54 : /:m$/.test(u) ? v * 39.3701 : v;
+  if (kind === 'len_ft') return /:m$/.test(u) ? v * 3.28084 : v;
+  if (kind === 'speed') return /km_h-1$/.test(u) ? v * 0.621371 : /m_s-1$/.test(u) ? v * 2.23694 : /:kn$/.test(u) ? v * 1.15078 : v;
+  if (kind === 'temp') return /degC$/.test(u) ? v * 9 / 5 + 32 : v;
+  return v;
+}
+/* Expand a gridded layer into a map of hour-key -> value.
+   Amount layers (snow, liquid) are divided evenly across the block. */
+function expand(layer, kind, isAmount) {
+  var out = new Map();
+  if (!layer || !Array.isArray(layer.values)) return out;
+  layer.values.forEach(function (it) {
+    var parts = String(it.validTime || '').split('/');
+    var t0 = Date.parse(parts[0]);
+    if (!isFinite(t0)) return;
+    var n = durHours(parts[1]);
+    var v = conv(it.value, layer.uom, kind);
+    if (v == null) return;
+    if (isAmount) v = v / n;
+    var k0 = Math.round(t0 / 3600000);
+    for (var i = 0; i < n; i++) out.set(k0 + i, v);
+  });
+  return out;
+}
+
+async function fetchNoaa(spot) {
+  var pt = await getJSON(API + '/points/' + (+spot.lat).toFixed(4) + ',' + (+spot.lon).toFixed(4));
+  var p = pt.properties || {};
+  if (!p.forecastHourly || !p.forecastGridData) { var e = new Error('notfound'); e.fatal = true; throw e; }
+  var both = await Promise.all([getJSON(p.forecastHourly), getJSON(p.forecastGridData)]);
+  return buildNoaa(p, both[0].properties || {}, both[1].properties || {});
+}
+
+function buildNoaa(p, hourly, grid) {
+  var tz = p.timeZone || Intl.DateTimeFormat().resolvedOptions().timeZone, tools = tzTools(tz);
+  var snow = expand(grid.snowfallAmount, 'len_in', true);
+  var qpf = expand(grid.quantitativePrecipitation, 'len_in', true);
+  var gust = expand(grid.windGust, 'speed', false);
+  var feels = expand(grid.apparentTemperature, 'temp', false);
+  if (!feels.size) feels = expand(grid.windChill, 'temp', false);
+  var level = expand(grid.snowLevel, 'len_ft', false);
+
+  var hours = (hourly.periods || []).map(function (pd) {
+    var t = Date.parse(pd.startTime);
+    if (!isFinite(t)) return null;
+    var k = Math.round(t / 3600000), row = tools.row(t);
+    var temp = pd.temperature;
+    if (pd.temperatureUnit === 'C') temp = temp * 9 / 5 + 32;
+    var ws = String(pd.windSpeed || '').match(/\d+(\.\d+)?/g);
+    row.isDay = !!pd.isDaytime;
+    row.temp = isNum(temp) ? temp : null;
+    row.wind = ws ? Math.max.apply(null, ws.map(Number)) : null;
+    row.dir = pd.windDirection || '';
+    row.short = pd.shortForecast || '';
+    row.pop = pd.probabilityOfPrecipitation && isNum(pd.probabilityOfPrecipitation.value) ? pd.probabilityOfPrecipitation.value : null;
+    row.snow = snow.has(k) ? snow.get(k) : null;
+    row.qpf = qpf.has(k) ? qpf.get(k) : null;
+    row.gust = gust.has(k) ? gust.get(k) : null;
+    row.feels = feels.has(k) ? feels.get(k) : null;
+    row.level = level.has(k) ? level.get(k) : null;
+    return row;
+  }).filter(Boolean);
+  if (!hours.length) throw new Error('NOAA returned an empty hourly forecast');
+
+  var elevFt = grid.elevation ? conv(grid.elevation.value, grid.elevation.unitCode || grid.elevation.uom, 'len_ft') : null;
+  if (elevFt == null && hourly.elevation) elevFt = conv(hourly.elevation.value, hourly.elevation.unitCode, 'len_ft');
+  var rl = p.relativeLocation && p.relativeLocation.properties;
+
+  /* NOAA's own snow-to-water ratio, used to turn other models' snow water into depth */
+  var sn = 0, lq = 0;
+  hours.forEach(function (h) { if (h.snow > 0.01 && h.qpf != null) { sn += h.snow; lq += h.qpf; } });
+
+  return finish({
+    source: 'noaa', primaryKey: 'noaa', primaryName: 'NOAA', primaryWho: 'National Weather Service',
+    ratio: sn >= 0.5 && lq > 0.02 ? clamp(sn / lq, 8, 20) : 10,
+    tools: tools, hours: hours, elevFt: elevFt, levelKind: 'snow',
+    place: rl ? 'Near ' + rl.city + ', ' + rl.state : '',
+    updated: Date.parse(hourly.updateTime || hourly.updated || hourly.generatedAt || grid.updateTime) || null
+  });
+}
+
+/* ---------------- Canada and anywhere else NOAA does not reach ----------------
+   Environment Canada's GEM model, read through Open-Meteo, shaped like the NOAA data. */
+var WMO = { 0: ['Sunny', 'Clear'], 1: ['Mostly Sunny', 'Mostly Clear'], 2: 'Partly Cloudy', 3: 'Cloudy', 45: 'Fog', 48: 'Freezing Fog',
+  51: 'Light Drizzle', 53: 'Drizzle', 55: 'Heavy Drizzle', 56: 'Light Freezing Drizzle', 57: 'Freezing Drizzle',
+  61: 'Light Rain', 63: 'Rain', 65: 'Heavy Rain', 66: 'Light Freezing Rain', 67: 'Freezing Rain',
+  71: 'Light Snow', 73: 'Snow', 75: 'Heavy Snow', 77: 'Snow Grains', 80: 'Light Rain Showers', 81: 'Rain Showers', 82: 'Heavy Rain Showers',
+  85: 'Snow Showers', 86: 'Heavy Snow Showers', 95: 'Thunderstorms', 96: 'Thunderstorms With Hail', 99: 'Thunderstorms With Hail' };
+function wmoText(code, day) {
+  var w = WMO[code];
+  return w == null ? '' : Array.isArray(w) ? w[day ? 0 : 1] : w;
+}
+function compass(deg) {
+  return isNum(deg) ? ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'][Math.round(deg / 22.5) % 16] : '';
+}
+function om(v, unit, kind) {               // Open-Meteo value -> the units this page uses, whatever unit it arrived in
+  if (!isNum(v)) return null;
+  unit = String(unit || '');
+  if (kind === 'temp') return /F/.test(unit) ? v : v * 9 / 5 + 32;
+  if (kind === 'speed') return /mp\/?h/i.test(unit) ? v : /m\/s/.test(unit) ? v * 2.23694 : /kn/.test(unit) ? v * 1.15078 : v * 0.621371;
+  if (kind === 'liquid') return /inch/i.test(unit) ? v : v / 25.4;
+  if (kind === 'water') return /inch/i.test(unit) ? v / 7 : v / 0.7 / 25.4;   // snowfall is depth at a fixed 7 to 1; undo that
+  if (kind === 'height') return /ft/i.test(unit) ? v : v * 3.28084;
+  return v;
+}
+async function fetchBackup(spot) {
+  var full = 'temperature_2m,apparent_temperature,precipitation_probability,precipitation,snowfall,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,freezing_level_height,is_day';
+  var core = 'temperature_2m,apparent_temperature,precipitation,snowfall,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m';
+  var tries = [['cmc_gem_seamless', full], ['gem_seamless', full], ['cmc_gem_seamless', core], ['', core]], lastErr = null;
+  for (var i = 0; i < tries.length; i++) {
+    var id = tries[i][0];
+    var url = OM + '?latitude=' + (+spot.lat).toFixed(4) + '&longitude=' + (+spot.lon).toFixed(4) + '&hourly=' + tries[i][1] +
+              (id ? '&models=' + id : '') + '&timeformat=unixtime&timezone=auto&forecast_days=8';
+    for (var n = 0; n < 2; n++) {
+      try {
+        var r = await fetch(url);
+        if (r.status === 400) { lastErr = new Error('Open-Meteo did not accept the request'); break; }   // try the next spelling
+        if (r.ok) return buildBackup(spot, await r.json(), id);
+        lastErr = new Error('Open-Meteo answered with error ' + r.status);
+      } catch (err) { lastErr = err; }
+      await sleep(700);
+    }
+  }
+  throw lastErr || new Error('No forecast');
+}
+function buildBackup(spot, j, id) {
+  var hr = j.hourly || {}, un = j.hourly_units || {};
+  function col(n) { return hr[n] || hr[n + '_' + id] || []; }
+  function unit(n) { return un[n] || un[n + '_' + id] || ''; }
+  var tz = j.timezone && j.timezone !== 'GMT' ? j.timezone : Intl.DateTimeFormat().resolvedOptions().timeZone, tools = tzTools(tz);
+  var at = new Map();
+  (hr.time || []).forEach(function (t, i) { at.set(Math.round((typeof t === 'number' ? t : Date.parse(t) / 1000) / 3600), i); });
+  var T = col('temperature_2m'), F = col('apparent_temperature'), P = col('precipitation_probability'), Q = col('precipitation'),
+      S = col('snowfall'), Wc = col('weather_code'), Ws = col('wind_speed_10m'), Wd = col('wind_direction_10m'),
+      Wg = col('wind_gusts_10m'), Fl = col('freezing_level_height'), D = col('is_day');
+  var hours = [];
+  for (var k = Math.floor(Date.now() / 3600000); hours.length < 156; k++) {
+    var i = at.get(k), nx = at.get(k + 1);
+    if (i == null || !isNum(T[i])) break;
+    var row = tools.row(k * 3600000);
+    var water = nx != null ? om(S[nx], unit('snowfall'), 'water') : null;    // sums cover the hour before their time stamp
+    row.isDay = D[i] == null ? (row.hr >= 7 && row.hr < 17) : !!D[i];
+    row.temp = om(T[i], unit('temperature_2m'), 'temp');
+    row.feels = om(F[i], unit('apparent_temperature'), 'temp');
+    row.wind = om(Ws[i], unit('wind_speed_10m'), 'speed');
+    row.gust = om(Wg[i], unit('wind_gusts_10m'), 'speed');
+    row.dir = compass(Wd[i]);
+    row.short = wmoText(Wc[i], row.isDay);
+    row.pop = isNum(P[i]) ? P[i] : null;
+    row.snow = water == null ? null : water * 10;
+    row.qpf = nx != null ? om(Q[nx], unit('precipitation'), 'liquid') : null;
+    row.level = om(Fl[i], unit('freezing_level_height'), 'height');
+    hours.push(row);
+  }
+  if (!hours.length) throw new Error('The model returned no hours');
+  return finish({
+    source: 'model', primaryKey: id ? 'gem' : 'blend',
+    primaryName: id ? 'Environment Canada' : 'Open-Meteo blend', primaryWho: id ? 'GEM model, the main forecast here' : 'best available models',
+    ratio: 10, tools: tools, hours: hours, elevFt: isNum(j.elevation) ? j.elevation * 3.28084 : null, levelKind: 'freezing',
+    place: spot.region || '', updated: null
+  });
+}
+function finish(d) {
+  d.snowEnd = -1;
+  d.hours.forEach(function (h, i) { if (h.snow != null) d.snowEnd = i; });
+  d.todayKey = d.tools.parts(Date.now()).key;
+  d.clock = d.tools.clock;
+  return d;
+}
+
+/* NOAA first, always. The Canadian model only where NOAA has nothing. */
+async function fetchForecast(spot) {
+  if (spot.ca) return fetchBackup(spot);
+  try { return await fetchNoaa(spot); }
+  catch (err) {
+    if (!(err && err.fatal)) throw err;
+    return fetchBackup(spot);
+  }
+}
+
+/* One comparison model from Open-Meteo -> Map of hour-key -> inches of snow water. Null if it has nothing. */
+async function fetchModel(spot, m) {
+  for (var i = 0; i < m.ids.length; i++) {
+    var id = m.ids[i];
+    var r = await fetch(OM + '?latitude=' + (+spot.lat).toFixed(4) + '&longitude=' + (+spot.lon).toFixed(4) +
+                        '&hourly=snowfall&models=' + id + '&timeformat=unixtime&forecast_days=8');
+    if (r.status === 400) continue;                 // unknown name or outside this model's area: try the next
+    if (!r.ok) return null;
+    var j = await r.json(), hr = j.hourly || {}, un = j.hourly_units || {};
+    var col = Array.isArray(hr.snowfall) ? 'snowfall' : 'snowfall_' + id;
+    if (!Array.isArray(hr.time) || !Array.isArray(hr[col])) continue;
+    var map = new Map(), any = false;
+    hr.time.forEach(function (t, k) {
+      var w = om(hr[col][k], un[col], 'water');
+      if (w == null) return;
+      map.set(Math.round(t / 3600) - 1, w);          // each value covers the hour before its time stamp
+      any = true;
+    });
+    if (any) return { m: m, water: map };
+  }
+  return null;
+}
+function fetchModels(spot, d) {
+  return Promise.all(MODELS.filter(function (m) { return m.key !== d.primaryKey; })
+    .map(function (m) { return fetchModel(spot, m).catch(function () { return null; }); }))
+    .then(function (list) { return list.filter(Boolean); });
+}
+
+/* ---------------- derived numbers ---------------- */
+function sumSnow(hours, from, to) {
+  var s = 0, any = false;
+  for (var i = from; i < Math.min(to, hours.length); i++) if (hours[i].snow != null) { s += hours[i].snow; any = true; }
+  return any ? s : null;
+}
+function rideDays(d) {
+  var map = new Map(), list = [];
+  d.hours.forEach(function (h, i) {
+    if (i > d.snowEnd || h.snow == null) return;
+    var r = map.get(h.rideKey);
+    if (!r) { r = { key: h.rideKey, dow: h.rideDow, md: h.rideMd, night: 0, day: 0, hours: 0 }; map.set(h.rideKey, r); list.push(r); }
+    r[h.part] += h.snow; r.hours++;
+  });
+  list.forEach(function (r) {
+    r.total = r.night + r.day;
+    r.label = r.key === d.todayKey ? 'Today' : r.dow;
+    r.long = r.key === d.todayKey ? 'today' : LONG_DAY[r.dow] || r.dow;
+  });
+  return list;
+}
+function pick(H, key, sign) {               // the hour with the lowest (sign -1) or highest (sign 1) value
+  var best = null;
+  H.forEach(function (h) { if (h[key] != null && (!best || sign * (h[key] - best[key]) > 0)) best = h; });
+  return best;
+}
+function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+
+/* ---------------- hero ---------------- */
+function renderHero(d) {
+  var H = d.hours;
+  var covered = d.snowEnd + 1;                 // hours with snowfall data
+  var win = Math.min(72, covered);
+  var total = covered ? sumSnow(H, 0, win) || 0 : null;
+  var t24 = covered ? sumSnow(H, 0, Math.min(24, covered)) || 0 : null;
+  var all = covered ? sumSnow(H, 0, covered) || 0 : null;
+
+  var where = [];
+  if (d.place) where.push(d.place);
+  if (isNum(d.elevFt)) where.push((where.length ? 'forecast' : 'Forecast') + ' point at ' + fFt(d.elevFt) + ' ft');
+  $('where').textContent = where.join(', ');
+
+  if (total == null) {
+    $('heroNum').textContent = '–';
+    $('heroLbl').textContent = 'No snowfall amounts for this point right now';
+    $('heroMore').textContent = '';
+  } else {
+    $('heroNum').textContent = fIn(total);
+    $('heroLbl').textContent = win >= 72 ? 'of new snow in the next 72 hours' : 'of new snow through ' + when(H[d.snowEnd]);
+    var more = [];
+    if (win > 24 && total >= 0.05) more.push(total - t24 < 0.05 ? 'All of it falls by this time tomorrow.' : fIn(t24) + ' in by this time tomorrow.');
+    if (covered > 78 && fIn(all) !== fIn(total)) more.push(fIn(all) + ' in through ' + LONG_DAY[H[d.snowEnd].dow] + '.');
+    $('heroMore').textContent = more.join(' ');
+  }
+
+  /* the stake */
+  var wrap = $('stakeWrap'), stake = $('stake'), PX = 150;
+  var top = total || 0;                       // keep the snow surface below the top of the stake
+  var max = top <= 9 ? 12 : top <= 19 ? 24 : top <= 29 ? 36 : top <= 39 ? 48 : Math.ceil(top * 1.25 / 24) * 24;
+  var band = max <= 12 ? 3 : max <= 24 ? 6 : max <= 48 ? 12 : 24;
+  var ppi = PX / max, b = band * ppi;
+  var depth = total != null && total >= 0.05 ? Math.max(3, total * ppi) : 0;
+  [[wrap, stake, '#fff'], [$('ghostWrap'), $('ghost'), '#c9d3df']].forEach(function (pair) {
+    pair[1].style.background = 'repeating-linear-gradient(to top, #e2482d 0 ' + b + 'px, ' + pair[2] + ' ' + b + 'px ' + (2 * b) + 'px)';
+    Array.prototype.slice.call(pair[0].querySelectorAll('.tick')).forEach(function (n) { n.remove(); });
+    for (var v = band; v <= max; v += band) {
+      if (depth && Math.abs(v * ppi - depth) < 10) continue;      // the surface tag already says it
+      var tk = el('span', { class: 'tick', text: v + '″' });
+      tk.style.bottom = (v * ppi) + 'px';
+      pair[0].appendChild(tk);
+    }
+  });
+  var fresh = $('fresh');
+  fresh.classList.toggle('none', depth === 0);
+  $('freshTag').textContent = depth ? fIn(total) + '″ new' : '';
+  requestAnimationFrame(function () { fresh.style.height = depth + 'px'; });
+
+  Sky.set(skyFor(d));                          // the animation follows this hour's weather
+}
+
+function renderNow(d) {
+  var h = d.hours[0], now = $('now');
+  clear(now);
+  var bits = [];
+  if (h.short) bits.push(h.short);
+  if (h.temp != null) bits.push(fInt(h.temp) + '°F' + (h.feels != null && Math.abs(h.feels - h.temp) >= 3 ? ', feels like ' + fInt(h.feels) + '°F' : ''));
+  now.appendChild(el('strong', { text: 'Right now: ' }));
+  now.appendChild(document.createTextNode(bits.join(', ') + '.'));
+  if (h.wind != null) {
+    var w = ' Wind ' + (h.dir ? h.dir + ' ' : '') + fInt(h.wind) + ' mph';
+    if (h.gust != null && h.gust - h.wind >= 5) w += ', gusting ' + fInt(h.gust);
+    now.appendChild(document.createTextNode(w + '.'));
+  }
+}
+
+function setStats(id, list) {
+  var box = $(id); clear(box);
+  list.forEach(function (s) {
+    if (!s) return;
+    var b = el('b', null, s.v); if (s.u) b.appendChild(el('small', { text: s.u }));
+    var lab = el('span');
+    if (s.key) { var k = el('i', { class: 'key-line' }); k.style.background = s.key; lab.appendChild(k); }
+    lab.appendChild(document.createTextNode(s.l));
+    box.appendChild(el('div', { class: 'stat' }, b, lab));
+  });
+}
+
+/* ---------------- chart engine (plain SVG) ---------------- */
+var gid = 0;
+function gradient(svg, color, top, bottom, color2) {     // top-to-bottom fade, returns a fill value
+  var defs = svg.querySelector('defs') || sv('defs', {}, svg), id = 'gr' + (++gid);
+  var g = sv('linearGradient', { id: id, x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  sv('stop', { offset: 0, 'stop-color': color, 'stop-opacity': top }, g);
+  sv('stop', { offset: 1, 'stop-color': color2 || color, 'stop-opacity': bottom }, g);
+  return 'url(#' + id + ')';
+}
+function niceTicks(min, max, count) {
+  if (!(max > min)) max = min + 1;
+  var raw = (max - min) / (count || 4);
+  var mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  var nrm = raw / mag;
+  var step = (nrm < 1.5 ? 1 : nrm < 3 ? 2 : nrm < 7 ? 5 : 10) * mag;
+  var lo = Math.floor(min / step + 1e-9) * step, hi = Math.ceil(max / step - 1e-9) * step, out = [];
+  for (var v = lo; v <= hi + step * 1e-6; v += step) out.push(+v.toFixed(6));
+  return out;
+}
+function topRound(x, y, w, h, r) {     // bar with rounded data-end, square baseline
+  r = Math.max(0, Math.min(r, w / 2, h));
+  return 'M' + x + ',' + (y + h) + 'V' + (y + r) + 'Q' + x + ',' + y + ' ' + (x + r) + ',' + y +
+         'H' + (x + w - r) + 'Q' + (x + w) + ',' + y + ' ' + (x + w) + ',' + (y + r) + 'V' + (y + h) + 'Z';
+}
+function r1(v) { return (Math.round(v * 10) / 10).toString(); }
+/* Smooth line through points without overshooting them (monotone cubic). */
+function segments(pts) {
+  var n = pts.length, out = [], dx = [], m = [], t = [], i;
+  if (n < 2) return out;
+  for (i = 0; i < n - 1; i++) { dx[i] = pts[i + 1][0] - pts[i][0]; m[i] = dx[i] ? (pts[i + 1][1] - pts[i][1]) / dx[i] : 0; }
+  t[0] = m[0]; t[n - 1] = m[n - 2];
+  for (i = 1; i < n - 1; i++) {
+    if (m[i - 1] * m[i] <= 0) t[i] = 0;
+    else { var w1 = 2 * dx[i] + dx[i - 1], w2 = dx[i] + 2 * dx[i - 1]; t[i] = (w1 + w2) / (w1 / m[i - 1] + w2 / m[i]); }
+  }
+  for (i = 0; i < n - 1; i++) {
+    out.push([pts[i][0], pts[i][1], pts[i][0] + dx[i] / 3, pts[i][1] + t[i] * dx[i] / 3,
+              pts[i + 1][0] - dx[i] / 3, pts[i + 1][1] - t[i + 1] * dx[i] / 3, pts[i + 1][0], pts[i + 1][1]]);
+  }
+  return out;
+}
+function fwd(segs, lead) {
+  if (!segs.length) return '';
+  var d = lead + r1(segs[0][0]) + ',' + r1(segs[0][1]);
+  segs.forEach(function (s) { d += 'C' + r1(s[2]) + ',' + r1(s[3]) + ' ' + r1(s[4]) + ',' + r1(s[5]) + ' ' + r1(s[6]) + ',' + r1(s[7]); });
+  return d;
+}
+function rev(segs) {
+  if (!segs.length) return '';
+  var last = segs[segs.length - 1], d = 'L' + r1(last[6]) + ',' + r1(last[7]);
+  for (var i = segs.length - 1; i >= 0; i--) {
+    var s = segs[i];
+    d += 'C' + r1(s[4]) + ',' + r1(s[5]) + ' ' + r1(s[2]) + ',' + r1(s[3]) + ' ' + r1(s[0]) + ',' + r1(s[1]);
+  }
+  return d;
+}
+function runsOf(vals, X, Y) {          // stretches of hours that have data
+  var out = [], cur = null;
+  vals.forEach(function (v, i) {
+    if (v == null) { cur = null; return; }
+    if (!cur) { cur = []; out.push(cur); }
+    cur.push([X(i), Y(v)]);
+  });
+  return out;
+}
+function drawLine(g, vals, X, Y, color, width) {
+  runsOf(vals, X, Y).forEach(function (run) {
+    if (run.length === 1) { sv('circle', { cx: run[0][0], cy: run[0][1], r: width / 2 + 0.5, fill: color }, g); return; }
+    sv('path', { d: fwd(segments(run), 'M'), fill: 'none', stroke: color, 'stroke-width': width, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, g);
+  });
+}
+function drawArea(g, vals, X, Y, edge, fill) {       // between the line and a level edge
+  runsOf(vals, X, Y).forEach(function (run) {
+    if (run.length < 2) return;
+    sv('path', { d: fwd(segments(run), 'M') + 'L' + r1(run[run.length - 1][0]) + ',' + r1(edge) + 'L' + r1(run[0][0]) + ',' + r1(edge) + 'Z', fill: fill }, g);
+  });
+}
+function drawBand(g, hi, lo, X, Y, fill) {           // between two lines
+  var start = -1;
+  for (var i = 0; i <= hi.length; i++) {
+    var ok = i < hi.length && hi[i] != null && lo[i] != null;
+    if (ok && start < 0) start = i;
+    if (!ok && start >= 0) {
+      if (i - start >= 2) {
+        var a = [], b = [];
+        for (var k = start; k < i; k++) { a.push([X(k), Y(hi[k])]); b.push([X(k), Y(lo[k])]); }
+        sv('path', { d: fwd(segments(a), 'M') + rev(segments(b)) + 'Z', fill: fill }, g);
+      }
+      start = -1;
+    }
+  }
+}
+function dots(g, series, i, X, Y) {
+  series.forEach(function (s) {
+    if (s.vals[i] == null) return;
+    sv('circle', { cx: X(i), cy: Y(s.vals[i]), r: 5, fill: s.color, stroke: '#fff', 'stroke-width': 2.5 }, g);
+  });
+}
+function extent(arrs) {
+  var lo = Infinity, hi = -Infinity;
+  arrs.forEach(function (a) { a.forEach(function (v) { if (v != null) { if (v < lo) lo = v; if (v > hi) hi = v; } }); });
+  return lo === Infinity ? null : [lo, hi];
+}
+function note(host, text) { clear(host); host.appendChild(el('p', { class: 'empty', text: text })); }
+
+/* cfg: { label, n, band, yMin, yMax, zero, yFmt, ticks:[{f,label,sub,major,center}], ref:{v,label}, xBand,
+          draw(g,X,Y,plot,svg), hover(i)->{title,rows,note}, mark(g,i,X,Y,plot), height } */
+function chart(host, cfg) {
+  clear(host);
+  var W = Math.max(260, host.clientWidth || 320), Hh = cfg.height || (W < 520 ? 232 : 270);
+  var m = { l: 36, r: 10, t: 18, b: cfg.xBand || 26 };
+  var plot = { l: m.l, t: m.t, w: W - m.l - m.r, h: Hh - m.t - m.b };
+  plot.r = plot.l + plot.w; plot.b = plot.t + plot.h;
+
+  var lo = cfg.zero ? 0 : cfg.yMin, hi = cfg.yMax;
+  if (cfg.ref) { lo = Math.min(lo, cfg.ref.v); hi = Math.max(hi, cfg.ref.v); }
+  if (!cfg.zero) { var pad = (hi - lo) * 0.1 || 1; lo -= pad; hi += pad; }
+  var yt = niceTicks(lo, hi, 3);
+  if (cfg.zero) yt = yt.filter(function (v) { return v >= 0; });
+  var y0 = yt[0], y1 = yt[yt.length - 1], n = cfg.n;
+  function Y(v) { return plot.b - (v - y0) / (y1 - y0) * plot.h; }
+  function X(i) { return cfg.band ? plot.l + (i + 0.5) / n * plot.w : plot.l + (n > 1 ? i / (n - 1) : 0.5) * plot.w; }
+  function FX(f) { return plot.l + f * plot.w; }
+
+  var svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + Hh, height: Hh, role: 'img', tabindex: '0',
+                        'aria-label': cfg.label + '. Use left and right arrow keys to read values.' }, host);
+  sv('defs', {}, svg);
+
+  yt.forEach(function (v) {
+    var yy = Math.round(Y(v)) + 0.5;
+    sv('line', { x1: plot.l, x2: plot.r, y1: yy, y2: yy, stroke: v === y0 ? C.axis : C.grid, 'stroke-width': 1 }, svg);
+    sv('text', { x: plot.l - 7, y: yy + 4, 'text-anchor': 'end' }, svg, cfg.yFmt ? cfg.yFmt(v) : String(v));
+  });
+  var lastX = -1e9;
+  (cfg.ticks || []).forEach(function (tk) {
+    var xx = Math.round(FX(tk.f)) + 0.5;
+    if (tk.major) sv('line', { x1: xx, x2: xx, y1: plot.t, y2: plot.b + 5, stroke: C.grid, 'stroke-width': 1 }, svg);
+    if (!tk.label) return;
+    var wide = tk.label.length * 6.6;
+    if (tk.center) {
+      sv('text', { x: xx, y: plot.b + 17, 'text-anchor': 'middle', class: 'day' }, svg, tk.label);
+      if (tk.sub) sv('text', { x: xx, y: plot.b + 31, 'text-anchor': 'middle' }, svg, tk.sub);
+    } else if (xx - lastX > 12 && xx + wide < plot.r + 6) {
+      sv('text', { x: xx + (tk.major ? 5 : 0), y: plot.b + 17, 'text-anchor': tk.major ? 'start' : 'middle', class: tk.major ? 'day' : '' }, svg, tk.label);
+      lastX = xx + (tk.major ? wide + 5 : wide / 2);
+    }
+  });
+
+  function drawRef() {
+    var yy = Y(cfg.ref.v);
+    sv('line', { x1: plot.l, x2: plot.r, y1: yy, y2: yy, stroke: C.ink2, 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }, svg);
+    var tx = sv('text', { x: plot.r - 2, y: yy - plot.t > 18 ? yy - 6 : yy + 14, 'text-anchor': 'end' }, svg, cfg.ref.label);
+    tx.setAttribute('paint-order', 'stroke'); tx.setAttribute('stroke', '#fff'); tx.setAttribute('stroke-width', 3.5);
+  }
+  if (cfg.ref && !cfg.band) drawRef();                 // under the data lines
+  cfg.draw(sv('g', {}, svg), X, Y, plot, svg);
+  if (cfg.ref && cfg.band) drawRef();                  // over the bars
+
+  /* hover / touch / keyboard layer */
+  var hov = sv('g', { 'pointer-events': 'none' }, svg);
+  var tip = el('div', { class: 'tip', hidden: '' });
+  host.appendChild(tip);
+  var cur = -1;
+  function show(i) {
+    i = clamp(i, 0, n - 1);
+    cur = i;
+    clear(hov);
+    if (!cfg.band) {
+      var cx = Math.round(X(i)) + 0.5;
+      sv('line', { x1: cx, x2: cx, y1: plot.t, y2: plot.b, stroke: C.ink2, 'stroke-width': 1 }, hov);
+    }
+    if (cfg.mark) cfg.mark(hov, i, X, Y, plot);
+    var info = cfg.hover(i);
+    clear(tip);
+    tip.appendChild(el('div', { class: 'tip-t', text: info.title }));
+    info.rows.forEach(function (r) {
+      var row = el('div', { class: 'tip-r' });
+      if (r.color) { var k = el('i'); k.style.background = r.color; row.appendChild(k); }
+      row.appendChild(el('b', { text: r.value }));
+      row.appendChild(el('span', { class: 'l', text: r.label }));
+      tip.appendChild(row);
+    });
+    if (info.note) tip.appendChild(el('div', { class: 'tip-n', text: info.note }));
+    tip.hidden = false;
+    var scale = (host.clientWidth || W) / W, tw = tip.offsetWidth, px = X(i) * scale;
+    var left = px + 14;
+    if (left + tw > host.clientWidth) left = px - tw - 14;
+    tip.style.left = clamp(left, 0, Math.max(0, host.clientWidth - tw)) + 'px';
+  }
+  function hide() { cur = -1; clear(hov); tip.hidden = true; }
+  function fromEvent(ev) {
+    var rect = svg.getBoundingClientRect();
+    var f = ((ev.clientX - rect.left) / rect.width * W - plot.l) / plot.w;
+    return cfg.band ? Math.floor(f * n) : Math.round(f * (n - 1));
+  }
+  svg.addEventListener('pointermove', function (ev) { show(fromEvent(ev)); });
+  svg.addEventListener('pointerdown', function (ev) { show(fromEvent(ev)); });
+  svg.addEventListener('pointerleave', function (ev) { if (ev.pointerType === 'mouse') hide(); });
+  svg.addEventListener('blur', hide);
+  svg.addEventListener('keydown', function (ev) {
+    if (ev.key === 'ArrowRight') { show(cur < 0 ? 0 : cur + 1); ev.preventDefault(); }
+    else if (ev.key === 'ArrowLeft') { show(cur < 0 ? n - 1 : cur - 1); ev.preventDefault(); }
+    else if (ev.key === 'Escape') hide();
+  });
+}
+
+/* x-axis marks for a slice of hours: day names at midnight, a few hour labels on short ranges */
+function timeTicks(H, div, range) {
+  var out = [];
+  H.forEach(function (h, i) {
+    if (!i) return;
+    if (h.hr === 0) out.push({ f: i / div, label: h.dow, major: true });
+    else if (range <= 24 && h.hr % 6 === 0) out.push({ f: i / div, label: hourLabel(h.hr) });
+    else if (range === 48 && h.hr === 12) out.push({ f: i / div, label: 'noon' });
+  });
+  return out;
+}
+
+/* ---------------- the charts ---------------- */
+function renderDays(d, days) {
+  var host = $('cDays');
+  if (!days.length) { setStats('dayStats', []); note(host, 'No snowfall amounts for this point right now.'); return; }
+  var best = null, top = null, sum = 0;
+  days.forEach(function (r) {
+    sum += r.total;
+    if (!top || r.total > top.total) top = r;
+    if ((r.key !== d.todayKey || d.hours[0].hr < 9) && (!best || r.night > best.night)) best = r;
+  });
+  var deep = best && best.night >= 0.5;
+  var call = deep ? best : top.total >= 0.5 ? top : null;       // the column to call out
+  setStats('dayStats', [
+    deep ? { v: fIn(best.night), u: 'in', l: 'deepest morning, ' + best.long } : { v: '0', u: 'in', l: 'no overnight refill in sight' },
+    { v: fIn(sum), u: 'in', l: 'in all through ' + LONG_DAY[d.hours[d.snowEnd].dow] }
+  ]);
+  var max = Math.max.apply(null, days.map(function (r) { return r.total; })), n = days.length;
+  chart(host, {
+    label: 'Snowfall by riding day, split into overnight and daytime',
+    n: n, band: true, zero: true, yMax: Math.max(max * 1.28, 1), xBand: 40, height: 250,
+    yFmt: function (v) { return v + '″'; },
+    ticks: days.map(function (r, i) { return { f: (i + 0.5) / n, label: r.label, sub: r.md, center: true }; }),
+    draw: function (g, X, Y, plot, svg) {
+      var bw = clamp(plot.w / n * 0.52, 14, 46);
+      var fNight = gradient(svg, C.dark, 1, 0.82), fDay = gradient(svg, C.light, 1, 0.8);
+      days.forEach(function (r, i) {
+        var x = X(i) - bw / 2, base = Y(0), hN = base - Y(r.night), hD = base - Y(r.day);
+        var gap = hN > 1 && hD > 1 ? 2 : 0;
+        if (hN > 0.5) {
+          if (hD > 1) sv('rect', { x: x, y: base - hN, width: bw, height: hN, fill: fNight }, g);
+          else sv('path', { d: topRound(x, base - hN, bw, hN, 7), fill: fNight }, g);
+        }
+        if (hD > 1) sv('path', { d: topRound(x, base - hN - hD, bw, Math.max(1, hD - gap), 7), fill: fDay }, g);
+        if (r.total < 0.05) return;
+        var txt = fIn(r.total) + '″', ty = base - hN - hD - 8;
+        if (r === call) {
+          var pw = txt.length * 8 + 16;
+          sv('rect', { x: X(i) - pw / 2, y: ty - 16, width: pw, height: 22, rx: 11, fill: C.ink }, g);
+          sv('text', { x: X(i), y: ty, 'text-anchor': 'middle', class: 'onpill' }, g, txt);
+        } else sv('text', { x: X(i), y: ty + 2, 'text-anchor': 'middle', class: 'val' }, g, txt);
+      });
+    },
+    mark: function (g, i, X, Y, plot) {
+      var bw = clamp(plot.w / n * 0.52, 14, 46) + 12;
+      sv('rect', { x: X(i) - bw / 2, y: plot.t, width: bw, height: plot.h, fill: C.ink, opacity: 0.06, rx: 6 }, g);
+    },
+    hover: function (i) {
+      var r = days[i];
+      return { title: cap(r.long) + (r.hours < 20 ? ' (partial day)' : ''),
+               rows: [{ color: C.dark, value: fIn(r.night) + ' in', label: 'overnight' },
+                      { color: C.light, value: fIn(r.day) + ' in', label: '9 AM to 4 PM' }] };
+    }
+  });
+}
+
+function renderSnow(d, H, range) {
+  var host = $('cSnow');
+  var k = range <= 24 ? 1 : range <= 48 ? 2 : range <= 72 ? 3 : 6;
+  var sub = 'Inches per ' + (k === 1 ? 'hour' : k + '-hour block') + '.';
+  var bins = [], i, j;
+  for (i = 0; i < H.length; i += k) {
+    var v = null, pop = null;
+    for (j = i; j < Math.min(i + k, H.length); j++) {
+      if (H[j].snow != null) v = (v || 0) + H[j].snow;
+      if (H[j].pop != null) pop = Math.max(pop || 0, H[j].pop);
+    }
+    bins.push({ a: H[i], b: H[Math.min(i + k, H.length) - 1], v: v, pop: pop });
+  }
+  var have = bins.filter(function (b) { return b.v != null; });
+  if (!have.length) { setStats('snowStats', []); $('snowSub').textContent = sub; note(host, 'No snowfall amounts for these hours.'); return; }
+
+  /* headline numbers: total in view and the heaviest three hours */
+  var last = -1; H.forEach(function (h, x) { if (h.snow != null) last = x; });
+  var total = sumSnow(H, 0, H.length) || 0, bi = -1, bv = 0;
+  for (i = 0; i + 3 <= last + 1; i++) {
+    var s3 = (H[i].snow || 0) + (H[i + 1].snow || 0) + (H[i + 2].snow || 0);
+    if (s3 > bv + 1e-9) { bv = s3; bi = i; }
+  }
+  var span = last < H.length - 1 ? 'through ' + when(H[last]) : range >= 168 ? 'next ' + Math.round(H.length / 24) + ' days' : 'next ' + range + ' hours';
+  setStats('snowStats', [
+    { v: fIn(total), u: 'in', l: span },
+    bi >= 0 && bv >= 0.3 ? { v: fIn(bv / 3), u: 'in an hour', l: 'heaviest, ' + when(H[bi]) + ' to ' + hourLabel((H[bi + 2].hr + 1) % 24) } : null
+  ]);
+  if (last < H.length - 1) sub += ' Amounts in this forecast stop ' + when(H[last]) + '.';
+  $('snowSub').textContent = sub;
+
+  var max = Math.max.apply(null, have.map(function (b) { return b.v; })), peak = -1, n = bins.length;
+  bins.forEach(function (b, x) { if (b.v != null && b.v >= 0.05 && (peak < 0 || b.v > bins[peak].v)) peak = x; });
+  chart(host, {
+    label: 'Snowfall in inches, ' + (k === 1 ? 'hourly' : 'in ' + k + '-hour blocks'),
+    n: n, band: true, zero: true, yMax: Math.max(max * 1.22, k === 1 ? 0.5 : 1),
+    yFmt: function (v) { return v + '″'; },
+    ticks: timeTicks(H, H.length, range),
+    draw: function (g, X, Y, plot, svg) {
+      var slot = plot.w / n, bw = clamp(slot - 3, 3, 30), fill = gradient(svg, C.s1, 1, 0.78, '#4f9bea');
+      bins.forEach(function (b, x) {
+        if (b.v == null || b.v < 0.005) return;
+        var h = Math.max(2, Y(0) - Y(b.v));
+        sv('path', { d: topRound(X(x) - bw / 2, Y(0) - h, bw, h, 5), fill: fill }, g);
+      });
+      if (peak >= 0) sv('text', { x: clamp(X(peak), plot.l + 16, plot.r - 16), y: Y(bins[peak].v) - 7, 'text-anchor': 'middle', class: 'val' }, g, fIn(bins[peak].v) + '″');
+    },
+    mark: function (g, x, X, Y, plot) {
+      var slot = plot.w / n;
+      sv('rect', { x: X(x) - slot / 2, y: plot.t, width: slot, height: plot.h, fill: C.ink, opacity: 0.08, rx: 3 }, g);
+    },
+    hover: function (x) {
+      var b = bins[x];
+      var rows = [{ color: C.s1, value: b.v == null ? 'No data' : fIn(b.v) + ' in', label: 'snow' }];
+      if (b.pop != null) rows.push({ value: Math.round(b.pop) + '%', label: 'chance of precipitation' });
+      return { title: when(b.a) + (k > 1 ? ' to ' + hourLabel((b.b.hr + 1) % 24) : ''), rows: rows, note: b.a.short };
+    }
+  });
+}
+
+/* Running totals: cum[i] is the snow that has fallen before hour i starts; null past a model's last hour. */
+function runningTotals(d) {
+  var H = d.hours;
+  function run(inc) {
+    var out = [0], live = true;
+    for (var i = 1; i < H.length; i++) {
+      var v = live ? inc(i - 1) : null;
+      if (v == null) { live = false; out.push(null); } else out.push(out[i - 1] + v);
+    }
+    return out;
+  }
+  var list = [{ key: d.primaryKey, name: d.primaryName, who: d.primaryWho, color: C.s1, lead: true,
+                cum: d.snowEnd < 0 ? H.map(function () { return null; }) : run(function (i) { return H[i].snow; }) }];
+  (state.models || []).forEach(function (x) {
+    list.push({ key: x.m.key, name: x.m.name, who: x.m.who, color: x.m.color,
+                cum: run(function (i) { var w = x.water.get(Math.round(H[i].t / 3600000)); return w == null ? null : w * d.ratio; }) });
+  });
+  return list;
+}
+
+function renderModels(d, H, range) {
+  var host = $('cModels'), legend = $('modelLegend');
+  var all = runningTotals(d), n = H.length;
+  var series = all.map(function (s) { return { key: s.key, name: s.name, color: s.color, lead: s.lead, vals: s.cum.slice(0, n) }; });
+  var main = series[0], others = series.slice(1);
+  $('modelTitle').textContent = main.name + ' and other models';
+
+  /* compare everyone at the last hour the main forecast covers inside this range */
+  var at = n - 1;
+  while (at > 0 && main.vals[at] == null) at--;
+  if (main.vals[at] == null) at = n - 1;
+  var reach = others.filter(function (s) { return s.vals[at] != null; });
+  var stats = [main.vals[at] != null ? { v: fIn(main.vals[at]), u: 'in', l: main.name + ' by ' + when(H[at]), key: C.s1 } : null];
+  var txt = 'Running total of new snow from now.';
+  if (state.models === undefined) txt += ' Loading the other models…';
+  else if (!others.length) txt += ' The other models did not load. The main forecast is unaffected.';
+  else if (reach.length) {
+    var lo = reach[0], hi = reach[0];
+    reach.forEach(function (s) { if (s.vals[at] < lo.vals[at]) lo = s; if (s.vals[at] > hi.vals[at]) hi = s; });
+    stats.push(fIn(lo.vals[at]) === fIn(hi.vals[at])
+      ? { v: fIn(lo.vals[at]), u: 'in', l: reach.length === 1 ? lo.name : 'every other model' }
+      : { v: fIn(lo.vals[at]) + '–' + fIn(hi.vals[at]), u: 'in', l: 'other models, from ' + lo.name + ' to ' + hi.name });
+  }
+  setStats('modelStats', stats);
+  $('modelSub').textContent = txt;
+
+  clear(legend);
+  var order = others.slice().sort(function (a, b) {
+    return (b.vals[at] == null ? -1 : b.vals[at]) - (a.vals[at] == null ? -1 : a.vals[at]);
+  });
+  order.forEach(function (s) {
+    var key = el('span', { class: 'key-line thin' }); key.style.background = s.color;
+    legend.appendChild(el('li', null, key, el('span', { class: 'nm', text: s.name }),
+      s.vals[at] == null ? el('span', { text: 'ends sooner' }) : el('b', { text: fIn(s.vals[at]) + '″' })));
+  });
+
+  var ex = extent(series.map(function (s) { return s.vals; }));
+  if (!ex) { note(host, 'No snowfall amounts for these hours.'); return; }
+  chart(host, {
+    label: 'Running total of new snow in inches, ' + main.name + ' compared with ' + others.length + ' other models',
+    n: n, zero: true, yMin: 0, yMax: Math.max(ex[1] * 1.12, 1), height: host.clientWidth < 520 ? 260 : 300,
+    yFmt: function (v) { return v + '″'; },
+    ticks: timeTicks(H, n - 1, range),
+    draw: function (g, X, Y, plot, svg) {
+      others.forEach(function (s) { drawLine(g, s.vals, X, Y, s.color, 2.25); });
+      if (main.vals[1] == null && main.vals[0] == null) return;
+      var last = 0; main.vals.forEach(function (v, i) { if (v != null) last = i; });
+      drawArea(g, main.vals, X, Y, Y(0), gradient(svg, C.s1, 0.3, 0.03));
+      drawLine(g, main.vals, X, Y, '#fff', 8);
+      drawLine(g, main.vals, X, Y, C.s1, 4);
+      sv('circle', { cx: X(last), cy: Y(main.vals[last]), r: 6, fill: C.s1, stroke: '#fff', 'stroke-width': 2.5 }, g);
+      var right = X(last) > plot.r - 96;
+      var tx = sv('text', { x: X(last) + (right ? -11 : 11), y: Y(main.vals[last]) + (right ? -11 : 4), 'text-anchor': right ? 'end' : 'start', class: 'val' }, g,
+                  (main.key === 'noaa' ? 'NOAA ' : '') + fIn(main.vals[last]) + '″');
+      tx.setAttribute('paint-order', 'stroke'); tx.setAttribute('stroke', '#fff'); tx.setAttribute('stroke-width', 3.5);
+    },
+    mark: function (g, i, X, Y) { dots(g, others, i, X, Y); dots(g, [main], i, X, Y); },
+    hover: function (i) {
+      return { title: 'By ' + when(H[i]),
+               rows: [main].concat(order).map(function (s) { return { color: s.color, value: s.vals[i] == null ? 'no data' : fIn(s.vals[i]) + ' in', label: s.name }; }) };
+    }
+  });
+
+  /* table twin, independent of the range */
+  var tm = $('tModels'); clear(tm);
+  tm.appendChild(el('caption', { text: 'Running total of new snow by model (inches)' }));
+  var hd = el('tr');
+  ['Model', '24 h', '48 h', '72 h', '6 days'].forEach(function (t) { hd.appendChild(el('th', { scope: 'col', text: t })); });
+  tm.appendChild(el('thead', null, hd));
+  var tb = el('tbody');
+  all.forEach(function (s) {
+    var tr = el('tr', null, el('td', null, s.name, el('small', { text: s.who })));
+    [24, 48, 72, 144].forEach(function (k) { var v = s.cum[Math.min(k, s.cum.length - 1)]; tr.appendChild(el('td', { text: v == null ? 'n/a' : fIn(v) })); });
+    tb.appendChild(tr);
+  });
+  tm.appendChild(tb);
+}
+
+/* o: { label, series:[{name,color,vals,width,fill}], band:[hiIndex,loIndex,fill], zero, floorMax, yFmt, vFmt, ref, note, empty } */
+function lineChart(host, H, range, o) {
+  var ex = extent(o.series.map(function (s) { return s.vals; }));
+  if (!ex) { note(host, o.empty); return false; }
+  chart(host, {
+    label: o.label, n: H.length, zero: o.zero, yMin: ex[0], yMax: o.zero ? Math.max(ex[1] * 1.12, o.floorMax || 1) : ex[1],
+    yFmt: o.yFmt, ref: o.ref, ticks: timeTicks(H, H.length - 1, range),
+    draw: function (g, X, Y, plot, svg) {
+      if (o.band) drawBand(g, o.series[o.band[0]].vals, o.series[o.band[1]].vals, X, Y, o.band[2]);
+      o.series.forEach(function (s) {
+        if (s.fill === 'below') drawArea(g, s.vals, X, Y, plot.b, gradient(svg, s.color, 0.3, 0.02));
+        if (s.fill === 'above') drawArea(g, s.vals, X, Y, plot.t, gradient(svg, s.color, 0.04, 0.24));
+      });
+      o.series.slice().reverse().forEach(function (s) { drawLine(g, s.vals, X, Y, s.color, s.width || 2.25); });   // first series ends up on top
+    },
+    mark: function (g, i, X, Y) { dots(g, o.series, i, X, Y); },
+    hover: function (i) {
+      return { title: when(H[i]),
+               rows: o.series.map(function (s) { return { color: s.color, value: s.vals[i] == null ? 'No data' : o.vFmt(s.vals[i]), label: s.name }; }),
+               note: o.note ? o.note(H[i]) : '' };
+    }
+  });
+  return true;
+}
+
+function renderTables(d, H, days) {
+  var td = $('tDays'); clear(td);
+  td.appendChild(el('caption', { text: 'Snow by riding day (inches)' }));
+  td.appendChild(el('thead', null, el('tr', null, el('th', { scope: 'col', text: 'Day' }), el('th', { scope: 'col', text: 'Overnight' }), el('th', { scope: 'col', text: 'Daytime' }), el('th', { scope: 'col', text: 'Total' }))));
+  var b1 = el('tbody');
+  days.forEach(function (r) {
+    b1.appendChild(el('tr', null, el('td', { text: cap(r.long) }), el('td', { text: fIn(r.night) }), el('td', { text: fIn(r.day) }), el('td', { text: fIn(r.total) })));
+  });
+  td.appendChild(b1);
+
+  var th = $('tHours'); clear(th);
+  th.appendChild(el('caption', { text: 'Hourly forecast for the selected range' }));
+  var head = el('tr');
+  ['Time', 'Sky', 'Temp °F', 'Feels °F', 'Wind mph', 'Gust mph', 'Snow in', 'Precip %', (d.levelKind === 'snow' ? 'Snow' : 'Freezing') + ' level ft'].forEach(function (t, i) {
+    head.appendChild(el('th', { scope: 'col', text: t, class: i === 1 ? 't' : '' }));
+  });
+  th.appendChild(el('thead', null, head));
+  var b2 = el('tbody');
+  H.forEach(function (h, i) {
+    var tr = el('tr', h.hr === 0 && i ? { class: 'newday' } : null);
+    [when(h), h.short, fInt(h.temp), fInt(h.feels), (h.dir ? h.dir + ' ' : '') + fInt(h.wind), fInt(h.gust),
+     h.snow == null ? 'n/a' : h.snow < 0.005 ? '0' : h.snow.toFixed(2), h.pop == null ? 'n/a' : String(Math.round(h.pop)), fFt(h.level)]
+      .forEach(function (v, j) { tr.appendChild(el('td', { text: v, class: j === 1 ? 't' : '' })); });
+    b2.appendChild(tr);
+  });
+  th.appendChild(b2);
+}
+
+function renderRange() {
+  var d = state.data; if (!d) return;
+  var range = state.range, H = d.hours.slice(0, Math.min(range, d.hours.length));
+  var deg = function (v) { return Math.round(v) + '°'; };
+
+  renderSnow(d, H, range);
+  renderModels(d, H, range);
+
+  var cold = pick(H, 'temp', -1), warm = pick(H, 'temp', 1);
+  setStats('tempStats', cold ? [
+    { v: Math.round(cold.temp) + '°', l: 'low, ' + when(cold) },
+    { v: Math.round(warm.temp) + '°', l: 'high, ' + when(warm) }
+  ] : []);
+  lineChart($('cTemp'), H, range, {
+    label: 'Air temperature and feels-like temperature in degrees Fahrenheit',
+    series: [{ name: 'air', color: C.s1, width: 3.5, fill: 'below', vals: H.map(function (h) { return h.temp; }) },
+             { name: 'feels like', color: C.s2, vals: H.map(function (h) { return h.feels; }) }],
+    yFmt: deg, vFmt: function (v) { return Math.round(v) + '°F'; },
+    ref: { v: 32, label: 'Freezing, 32°F' },
+    note: function (h) { return h.short; },
+    empty: 'No temperature data.'
+  });
+
+  var gusty = pick(H, 'gust', 1), windy = pick(H, 'wind', 1);
+  setStats('windStats', [
+    gusty ? { v: String(Math.round(gusty.gust)), u: 'mph', l: 'strongest gust, ' + when(gusty) } : null,
+    windy ? { v: String(Math.round(windy.wind)), u: 'mph', l: 'strongest steady wind' } : null
+  ]);
+  lineChart($('cWind'), H, range, {
+    label: 'Sustained wind and gusts in miles per hour', zero: true, floorMax: 20,
+    series: [{ name: 'sustained', color: C.s1, width: 3.5, vals: H.map(function (h) { return h.wind; }) },
+             { name: 'gusts', color: C.s2, vals: H.map(function (h) { return h.gust; }) }],
+    band: [1, 0, 'rgba(244,114,48,.16)'],
+    yFmt: function (v) { return String(v); }, vFmt: function (v) { return Math.round(v) + ' mph'; },
+    note: function (h) { return h.dir ? 'From the ' + h.dir : ''; },
+    empty: 'No wind data.'
+  });
+
+  var lv = H.map(function (h) { return h.level; });
+  var hasLevel = lv.some(function (v) { return v != null; });
+  $('pLevel').hidden = !hasLevel;
+  if (hasLevel) {
+    var snowKind = d.levelKind === 'snow', word = snowKind ? 'snow level' : 'freezing level';
+    $('levelTitle').textContent = cap(word);
+    $('levelKey').textContent = snowKind ? 'Snow falls above the line' : 'Colder than freezing above the line';
+    $('levelSub').textContent = snowKind
+      ? 'Elevation where rain turns to snow. When the line climbs past the dashed one, it is raining at the forecast point.'
+      : 'Elevation of the freezing mark. Snow usually holds to about 1,000 ft below it.';
+    var lowL = pick(H, 'level', -1), highL = pick(H, 'level', 1);
+    setStats('levelStats', [
+      { v: fFt(lowL.level), u: 'ft', l: 'lowest, ' + when(lowL) },
+      { v: fFt(highL.level), u: 'ft', l: 'highest, ' + when(highL) }
+    ]);
+    lineChart($('cLevel'), H, range, {
+      label: cap(word) + ' in feet compared with the forecast point elevation',
+      series: [{ name: word, color: C.s1, width: 3.5, fill: 'above', vals: lv }],
+      yFmt: function (v) { return v >= 1000 ? (v / 1000) + 'K' : String(v); },
+      vFmt: function (v) { return fFt(v) + ' ft'; },
+      ref: isNum(d.elevFt) ? { v: d.elevFt, label: 'Forecast point, ' + fFt(d.elevFt) + ' ft' } : null,
+      note: function (h) { return snowKind && isNum(d.elevFt) && h.level != null ? (h.level > d.elevFt ? 'Rain line is above the forecast point' : 'Cold enough for snow here') : ''; },
+      empty: ''
+    });
+  }
+  renderTables(d, H, state.days || []);
+}
+
+function renderAll() {
+  var d = state.data; if (!d) return;
+  state.days = rideDays(d);
+  $('main').classList.remove('nodata');
+  renderHero(d);
+  renderNow(d);
+  renderDays(d, state.days);
+  renderRange();
+}
+
+/* ---------------- animated weather over the hero ----------------
+   Draws what the forecast says is happening this hour: snow, rain, wind streaks,
+   sunshine, stars on a clear night, or drifting cloud. */
+function skyFor(d) {
+  var h = d.hours[0], tx = (h.short || '').toLowerCase();
+  var maybe = /chance/.test(tx) && !(h.pop >= 50);          // "chance of" wording under 50%: not falling right now
+  var sn = /snow|flurr|blizzard|sleet|wintry|ice pellet/.test(tx);
+  var rn = /rain|drizzle|thunder/.test(tx) || (/shower/.test(tx) && !sn);
+  var precip = maybe ? null : sn && rn ? 'mix' : sn ? 'snow' : rn ? 'rain' : null;
+  var amount = 0;
+  if (precip === 'rain') amount = Math.max(0.3, clamp((h.qpf || 0) / 0.12, 0, 1));
+  else if (precip) {
+    var r = 0, n = 0;
+    for (var i = 0; i < Math.min(3, d.hours.length); i++) if (d.hours[i].snow != null) { r += d.hours[i].snow; n++; }
+    amount = Math.max(0.25, clamp((n ? r / n : 0) / 0.8, 0, 1));
+  }
+  if (precip && /heavy/.test(tx)) amount = Math.max(amount, 0.85);
+  if (precip && /light|flurr|drizzle|grains/.test(tx)) amount = Math.min(amount, 0.45);
+  var gusty = h.wind >= 18 || h.gust >= 28 || /wind|breez|blust/.test(tx);
+  var clear = /sunny|clear|fair/.test(tx);
+  var sun = !precip && h.isDay && clear, stars = !precip && !h.isDay && clear;
+  var clouds = precip ? 0 : /partly/.test(tx) ? 0.4 : /cloud|overcast|fog|haz/.test(tx) ? 0.8 : maybe ? 0.6 : clear ? (/mostly/.test(tx) ? 0.25 : 0) : 0.5;
+  var label = precip === 'mix' ? 'rain and snow' : precip ? precip : gusty ? 'wind' : sun ? 'sunshine' : stars ? 'clear night' : 'cloud';
+  return { precip: precip, amount: amount, wind: h.wind || 0, gusty: gusty, sun: sun, stars: stars, clouds: clouds, label: label };
+}
+
+var Sky = (function () {
+  var cv = $('flakes'), ctx = cv.getContext('2d');
+  var W = 0, H = 0, dpr = 1, raf = 0, visible = true, t = 0;
+  var cfg = { precip: null, amount: 0, wind: 0, gusty: false, sun: false, stars: false, clouds: 0 };
+  var drops = [], streaks = [], starList = [], cloudList = [];
+
+  function size() {
+    var r = cv.getBoundingClientRect();
+    dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = r.width; H = r.height;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (REDUCED) { fit(); paint(); }
+  }
+  function drop(anyY) {
+    var z = Math.random();
+    return { x: Math.random() * (W + 120) - 60, y: anyY ? Math.random() * H : -12, z: z, ph: Math.random() * 6.28,
+             rain: cfg.precip === 'rain' || (cfg.precip === 'mix' && Math.random() < 0.5) };
+  }
+  function streak(anyX) {
+    return { x: anyX ? Math.random() * W : -200, y: 40 + Math.random() * Math.max(40, H - 80), len: 70 + Math.random() * 130,
+             v: 3 + Math.random() * 3, ph: Math.random() * 6.28 };
+  }
+  function fit() {
+    var k = Math.max(0.6, W / 420);
+    var want = cfg.precip ? Math.round((30 + cfg.amount * 170) * k * (cfg.precip === 'rain' ? 1.2 : 1)) : 0;
+    while (drops.length < want) drops.push(drop(true));
+    drops.length = Math.min(drops.length, want);
+    want = cfg.gusty ? Math.round(clamp(8 + cfg.wind / 3, 8, 22) * Math.max(0.7, k * 0.8)) : 0;
+    while (streaks.length < want) streaks.push(streak(true));
+    streaks.length = Math.min(streaks.length, want);
+    want = cfg.stars ? Math.round(55 * k) : 0;
+    while (starList.length < want) starList.push({ x: Math.random(), y: Math.random() * 0.62, r: 0.6 + Math.random() * 1.1, ph: Math.random() * 6.28 });
+    starList.length = Math.min(starList.length, want);
+    want = Math.round(cfg.clouds * 6);
+    while (cloudList.length < want) cloudList.push({ x: Math.random() * 1.2 - 0.1, y: 0.08 + Math.random() * 0.5, s: 70 + Math.random() * 80, v: 0.06 + Math.random() * 0.12 });
+    cloudList.length = Math.min(cloudList.length, want);
+  }
+  function glow(x, y, r, color, a) {
+    var g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, 'rgba(' + color + ',' + a + ')'); g.addColorStop(1, 'rgba(' + color + ',0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+  }
+  function paint() {
+    var i;
+    ctx.clearRect(0, 0, W, H);
+    if (cfg.sun) {
+      var sx = W - Math.min(120, W * 0.22), sy = H - 172, pulse = 1 + Math.sin(t * 0.02) * 0.03, a = t * 0.004;
+      glow(sx, sy, 190 * pulse, '255,205,110', 0.34);
+      glow(sx, sy, 70 * pulse, '255,226,150', 0.55);
+      ctx.strokeStyle = 'rgba(255,221,130,.85)'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+      for (i = 0; i < 12; i++) {
+        var an = a + i * 0.5236, r0 = 36 * pulse, r1 = r0 + (i % 2 ? 13 : 24) + Math.sin(t * 0.03 + i) * 2;
+        ctx.beginPath(); ctx.moveTo(sx + Math.cos(an) * r0, sy + Math.sin(an) * r0);
+        ctx.lineTo(sx + Math.cos(an) * r1, sy + Math.sin(an) * r1); ctx.stroke();
+      }
+      ctx.fillStyle = '#ffd86e'; ctx.beginPath(); ctx.arc(sx, sy, 25 * pulse, 0, 6.2832); ctx.fill();
+    }
+    for (i = 0; i < starList.length; i++) {
+      var st = starList[i];
+      ctx.globalAlpha = 0.25 + 0.6 * Math.abs(Math.sin(t * 0.012 + st.ph));
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(st.x * W, st.y * H, st.r, 0, 6.2832); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    for (i = 0; i < cloudList.length; i++) {
+      var c = cloudList[i], cx = c.x * W, cy = c.y * H;
+      glow(cx, cy, c.s, '255,255,255', 0.16); glow(cx + c.s * 0.7, cy + c.s * 0.12, c.s * 0.8, '255,255,255', 0.13);
+      glow(cx - c.s * 0.65, cy + c.s * 0.18, c.s * 0.7, '255,255,255', 0.12);
+    }
+    ctx.lineCap = 'round';
+    for (i = 0; i < streaks.length; i++) {
+      var s = streaks[i], g = ctx.createLinearGradient(s.x, 0, s.x + s.len, 0);
+      g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.6, 'rgba(255,255,255,.34)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.strokeStyle = g; ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.moveTo(s.x, s.y);
+      ctx.quadraticCurveTo(s.x + s.len / 2, s.y + Math.sin(s.ph) * 9, s.x + s.len, s.y + Math.sin(s.ph + 1) * 4); ctx.stroke();
+    }
+    var slant = clamp(cfg.wind / 40, 0, 1);
+    for (i = 0; i < drops.length; i++) {
+      var f = drops[i];
+      if (f.rain) {
+        ctx.strokeStyle = 'rgba(205,228,255,' + (0.3 + f.z * 0.4) + ')'; ctx.lineWidth = 1 + f.z * 0.6;
+        ctx.beginPath(); ctx.moveTo(f.x, f.y); ctx.lineTo(f.x - (1 + slant * 7) * 1.4, f.y - (11 + f.z * 7)); ctx.stroke();
+      } else {
+        ctx.globalAlpha = 0.35 + f.z * 0.6; ctx.fillStyle = '#fff';
+        ctx.beginPath(); ctx.arc(f.x, f.y, 0.8 + f.z * 2.1, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1;
+      }
+    }
+  }
+  function step() {
+    raf = 0; t++;
+    fit();
+    var slant = clamp(cfg.wind / 40, 0, 1), i;
+    for (i = 0; i < drops.length; i++) {
+      var f = drops[i];
+      if (f.rain) { f.y += 11 + f.z * 7; f.x += 1 + slant * 7; }
+      else { f.ph += 0.02; f.y += 0.35 + f.z * 1.1; f.x += (0.15 + slant * 2.2) * (0.5 + f.z) + Math.sin(f.ph) * 0.25; }
+      if (f.y > H + 12 || f.x > W + 66) {
+        var side = f.x > W + 66; drops[i] = drop(false);
+        if (side) { drops[i].x = -60 + Math.random() * 50; drops[i].y = Math.random() * H; }
+      }
+    }
+    for (i = 0; i < streaks.length; i++) {
+      var s = streaks[i];
+      s.x += s.v + slant * 9; s.ph += 0.05;
+      if (s.x > W + 20) streaks[i] = streak(false);
+    }
+    for (i = 0; i < cloudList.length; i++) { cloudList[i].x += cloudList[i].v / Math.max(W, 1) * (1 + slant * 3); if (cloudList[i].x > 1.25) cloudList[i].x = -0.25; }
+    paint();
+    loop();
+  }
+  function loop() { if (!raf && visible && !REDUCED && !document.hidden) raf = requestAnimationFrame(step); }
+  window.addEventListener('resize', size);
+  document.addEventListener('visibilitychange', loop);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; loop(); }).observe(cv);
+  size(); loop();
+  return {
+    set: function (next) {
+      var changed = next.precip !== cfg.precip;
+      cfg = next;
+      if (changed) drops.length = 0;
+      $('hero').setAttribute('data-sky', next.label);
+      size(); fit(); if (REDUCED) paint(); else loop();
+    }
+  };
+})();
+
+/* ---------------- logos and cameras ---------------- */
+function initials(name) {
+  return name.replace(/[^A-Za-z0-9 ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(function (w) { return w.charAt(0).toUpperCase(); }).join('');
+}
+/* Try the resort's own icon, then two favicon services, then fall back to initials. */
+function setLogo(img, holder, spot) {
+  var srcs = [], i = 0;
+  if (spot.logo) srcs.push(spot.logo);
+  if (spot.domain) {
+    srcs.push('https://www.google.com/s2/favicons?sz=128&domain=' + spot.domain);
+    srcs.push('https://icons.duckduckgo.com/ip3/' + spot.domain + '.ico');
+  }
+  holder.setAttribute('data-mono', initials(spot.name));
+  function next() {
+    if (i >= srcs.length) { img.onerror = img.onload = null; img.removeAttribute('src'); img.hidden = true; holder.classList.add('mono'); return; }
+    holder.classList.remove('mono'); img.hidden = false; img.src = srcs[i++];
+  }
+  img.onerror = next;
+  img.onload = function () { if (img.naturalWidth < 8) next(); };
+  next();
+}
+
+function camStore() { try { return JSON.parse(localStorage.getItem(CAM_KEY) || '{}') || {}; } catch (e) { return {}; } }
+function camSave(st) { try { localStorage.setItem(CAM_KEY, JSON.stringify(st)); } catch (e) {} }
+function camList(spot) {
+  var mine = camStore()[spot.name] || {}, list = (CAMS[spot.name] || []).slice();
+  if (mine.custom) list.unshift(mine.custom);
+  return list;
+}
+function camUrls(cam) {
+  var bust = 't=' + Math.floor(Date.now() / 60000);
+  if (cam.yt) return ['maxresdefault_live', 'sddefault_live', 'hqdefault_live'].map(function (v) { return 'https://i.ytimg.com/vi/' + cam.yt + '/' + v + '.jpg?' + bust; });
+  return [cam.img + (cam.img.indexOf('?') < 0 ? '?' : '&') + bust];
+}
+function parseCam(text) {
+  text = String(text || '').trim();
+  var m = /(?:youtube\.com\/(?:watch\?(?:.*&)?v=|live\/|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/.exec(text);
+  if (m) return { name: 'My camera', note: '', yt: m[1] };
+  if (/^[A-Za-z0-9_-]{11}$/.test(text)) return { name: 'My camera', note: '', yt: text };
+  if (/^https:\/\/\S+$/i.test(text)) return { name: 'My camera', note: '', img: text };
+  return null;
+}
+var camToken = 0;
+function editCam() {
+  var f = $('camForm');
+  f.hidden = false; $('camUrl').value = '';
+  window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
+  $('camUrl').focus({ preventScroll: true });
+}
+function showCam() {
+  var spot = state.spot, hero = $('hero'), box = $('cams'), list = camList(spot);
+  var mine = camStore()[spot.name] || {};
+  var chosen = clamp(mine.pick || 0, 0, Math.max(0, list.length - 1));
+  var token = ++camToken, noteEl = $('camNote');
+  clear(box); clear(noteEl);
+  function chip(text, pressed, fn) {
+    var b = el('button', { type: 'button' }, text);
+    if (pressed != null) b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+    b.addEventListener('click', fn); box.appendChild(b); return b;
+  }
+  list.forEach(function (cam, i) {
+    var b = chip(cam.name, i === chosen, function () {
+      var st = camStore(); st[spot.name] = st[spot.name] || {}; st[spot.name].pick = i; camSave(st); showCam();
+    });
+    b.title = cam.note ? cam.name + ' camera, ' + cam.note : cam.name + ' camera';
+  });
+  if (!list.length) {
+    chip('Add a camera', null, editCam);
+    hero.classList.remove('has-cam');
+    return;
+  }
+
+  var cam = list[chosen], urls = camUrls(cam), n = 0;
+  function offline() {
+    hero.classList.remove('has-cam');
+    var off = el('button', { type: 'button', class: 'off' }, cam.name + ' camera is offline');
+    off.addEventListener('click', editCam);
+    box.insertBefore(off, box.firstChild);
+  }
+  (function tryNext() {
+    if (n >= urls.length) { if (token === camToken) offline(); return; }
+    var im = new Image();
+    im.referrerPolicy = 'no-referrer';
+    im.onload = function () {
+      if (token !== camToken) return;
+      if (im.naturalWidth <= 160) { tryNext(); return; }       // YouTube answers a dead stream with a tiny placeholder
+      $('camImg').src = im.src;
+      hero.classList.add('has-cam');
+      noteEl.appendChild(document.createTextNode('Still from the ' + cam.name + ' cam' + (cam.note ? ', ' + cam.note : '') + '. '));
+      if (cam.yt) noteEl.appendChild(el('a', { href: 'https://www.youtube.com/watch?v=' + cam.yt, target: '_blank', rel: 'noopener' }, 'Watch live'));
+    };
+    im.onerror = function () { if (token === camToken) tryNext(); };
+    im.src = urls[n++];
+  })();
+}
+
+/* ---------------- switching mountains ---------------- */
+function sameSpot(a, b) { return a === b || (!!a && !!b && !a.slug && !b.slug && a.lat === b.lat && a.lon === b.lon); }
+function readRoute() {
+  var h = '';
+  try { h = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { return null; }
+  if (!h) return null;
+  if (h.indexOf('at=') === 0) {
+    var p = h.slice(3).split(','), lat = parseFloat(p[0]), lon = parseFloat(p[1]);
+    if (lat >= -90 && lat <= 90 && lon >= -180 && lon <= 180) return { name: (p.slice(2).join(',').trim() || 'Custom spot').slice(0, 40), lat: lat, lon: lon };
+    return null;
+  }
+  return FLAT.filter(function (s) { return s.slug === h; })[0] || null;
+}
+function setRoute(spot) {
+  var h = spot === HOME_SPOT ? '' : spot.slug ? '#' + spot.slug : '#at=' + spot.lat + ',' + spot.lon + ',' + encodeURIComponent(spot.name);
+  try { history.replaceState(null, '', h || (location.pathname + location.search)); }
+  catch (e) { try { location.hash = h; } catch (e2) {} }
+}
+function showSpot() {                              // everything on screen that names the current mountain
+  var spot = state.spot, home = spot === HOME_SPOT;
+  $('name').textContent = spot.name;
+  document.title = spot.name + ' snow forecast';
+  $('goHome').hidden = home; $('homeTag').hidden = !home;
+  setLogo($('badgeImg'), $('badge'), spot);
+  REGIONS.forEach(function (rg) { rg.btn.classList.toggle('here', !home && spot.rg === rg); });
+  var link = $('noaaLink');
+  if (spot.ca) { link.href = 'https://weather.gc.ca/'; link.textContent = 'Open Environment Canada’s forecasts'; }
+  else {
+    link.href = 'https://forecast.weather.gov/MapClick.php?lat=' + (+spot.lat).toFixed(4) + '&lon=' + (+spot.lon).toFixed(4);
+    link.textContent = 'Open NOAA’s own forecast page for this spot';
+  }
+}
+function openRegion(rg) {
+  state.open = rg;
+  REGIONS.forEach(function (x) { x.btn.setAttribute('aria-expanded', x === rg ? 'true' : 'false'); });
+  var ul = $('tiles');
+  $('mtns').hidden = !rg; $('custom').hidden = true;
+  clear(ul);
+  if (!rg) return;
+  rg.spots.forEach(function (sp) {
+    var img = el('img', { alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' }), disc = el('span', { class: 'disc' }, img);
+    var tx = el('span', { class: 'tx' }, el('b', { text: sp.name }));
+    if (sp.sub) tx.appendChild(el('small', { text: sp.sub }));
+    var b = el('button', { type: 'button', class: 'tile' }, disc, tx);
+    if (sp === state.spot) b.setAttribute('aria-current', 'true');
+    b.addEventListener('click', function () { choose(sp); });
+    setLogo(img, disc, sp);
+    ul.appendChild(el('li', null, b));
+  });
+}
+function choose(spot, fromRoute) {
+  openRegion(null);
+  if (!sameSpot(spot, state.spot)) {
+    state.spot = spot; state.data = null; state.models = undefined;
+    $('main').classList.add('nodata'); $('camForm').hidden = true;
+    $('heroNum').textContent = '–'; $('heroMore').textContent = ''; $('heroLbl').textContent = 'of new snow';
+    $('fresh').style.height = '0px'; $('fresh').classList.add('none');
+    if (!fromRoute) setRoute(spot);
+    showSpot();
+    load();
+  }
+  window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
+}
+function buildSwitcher() {
+  var box = $('regions');
+  REGIONS.forEach(function (rg) {
+    var b = el('button', { type: 'button', 'aria-expanded': 'false', 'aria-controls': 'mtns', 'aria-label': rg.name + ' (' + rg.abbr + ') mountains' },
+               el('span', { class: 'abbr', text: rg.abbr }), el('span', { class: 'full', text: rg.name }));
+    b.addEventListener('click', function () { openRegion(state.open === rg ? null : rg); });
+    rg.btn = b; box.appendChild(b);
+  });
+  $('goHomeText').textContent = HOME_SPOT.name;
+  $('goHome').setAttribute('aria-label', 'Back to ' + HOME_SPOT.name);
+  $('goHome').addEventListener('click', function () { choose(HOME_SPOT); });
+  $('useCoords').addEventListener('click', function () {
+    var f = $('custom'); f.hidden = !f.hidden;
+    if (!f.hidden) $('cLat').focus();
+  });
+  $('useGeo').addEventListener('click', function () {
+    if (!navigator.geolocation) { showError('This browser cannot share a location. Enter coordinates instead.'); return; }
+    setStatus('Finding your location…');
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      choose({ name: 'My location', lat: +pos.coords.latitude.toFixed(4), lon: +pos.coords.longitude.toFixed(4) });
+    }, function () {
+      setStatus('');
+      showError('Location was not shared. Allow location access for this page, or enter coordinates instead.');
+    }, { timeout: 12000, maximumAge: 600000 });
+  });
+  $('custom').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var lat = parseFloat($('cLat').value), lon = parseFloat($('cLon').value);
+    if (!(lat >= -90 && lat <= 90) || !(lon >= -180 && lon <= 180)) {
+      $('cHint').textContent = 'Enter latitude between -90 and 90 and longitude between -180 and 180.';
+      return;
+    }
+    $('cHint').textContent = 'Longitudes in North America are negative.';
+    choose({ name: ($('cName').value.trim() || 'Custom spot').slice(0, 40), lat: +lat.toFixed(4), lon: +lon.toFixed(4) });
+  });
+}
+
+/* ---------------- loading and controls ---------------- */
+function setStatus(text) { $('status').textContent = text || ''; }
+function showError(text) { $('alertText').textContent = text; $('alert').hidden = false; }
+
+async function load() {
+  var id = ++state.loadId, spot = state.spot, btn = $('refresh');
+  state.loading = true;
+  btn.setAttribute('aria-busy', 'true'); $('refreshText').textContent = 'Refreshing';
+  showCam();
+  $('alert').hidden = true;
+  $('main').classList.add('stale');
+  if (!state.data) $('where').textContent = 'Loading the forecast…';
+  setStatus('Loading the forecast for ' + spot.name + '…');
+  try {
+    var d = await fetchForecast(spot);
+    if (id !== state.loadId) return;
+    state.data = d; state.lastLoad = Date.now();
+    renderAll();
+    var checked = 'Checked at ' + d.clock(Date.now()) + '. Times are local to the mountain.';
+    setStatus(d.source === 'noaa'
+      ? (d.updated ? 'NOAA issued this forecast at ' + d.clock(d.updated) + '. ' : 'NOAA forecast. ') + checked
+      : 'NOAA does not cover this spot, so this is ' + (d.primaryKey === 'gem' ? 'Environment Canada’s GEM model' : 'a blend of models') + '. ' + checked);
+    fetchModels(spot, d).then(function (list) {            // the main forecast is already on screen; the other models follow
+      if (id !== state.loadId) return;
+      state.models = list;
+      renderModels(d, d.hours.slice(0, Math.min(state.range, d.hours.length)), state.range);
+    });
+  } catch (err) {
+    if (id !== state.loadId) return;
+    setStatus('');
+    if (navigator.onLine === false) showError('You are offline. Reconnect and refresh to load the forecast.');
+    else showError('The forecast for ' + spot.name + ' did not load. Forecast servers time out now and then, and some in-app previews block live data. Try again, or open this page in Safari or Chrome.');
+    if (!state.data) $('where').textContent = 'Forecast not loaded';
+  } finally {
+    if (id === state.loadId) {
+      state.loading = false;
+      btn.removeAttribute('aria-busy'); $('refreshText').textContent = 'Refresh';
+      $('main').classList.remove('stale');
+    }
+  }
+}
+
+function init() {
+  buildSwitcher();
+  state.spot = readRoute() || HOME_SPOT;
+  showSpot();
+
+  $('refresh').addEventListener('click', load);
+  $('retry').addEventListener('click', load);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="range"]'), function (r) {
+    r.addEventListener('change', function () { if (r.checked) { state.range = +r.value; renderRange(); } });
+  });
+
+  $('camForm').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var cam = parseCam($('camUrl').value);
+    if (!cam) { $('camHint').textContent = 'That does not look like a YouTube link or an https image address.'; return; }
+    var st = camStore(); st[state.spot.name] = { custom: cam, pick: 0 }; camSave(st);
+    $('camHint').textContent = 'Paste the resort’s YouTube live link, or the address of a webcam image.';
+    $('camForm').hidden = true; showCam();
+  });
+  $('camEdit').addEventListener('click', editCam);
+  $('camClear').addEventListener('click', function () {
+    var st = camStore(); delete st[state.spot.name]; camSave(st);
+    $('camForm').hidden = true; showCam();
+  });
+  setInterval(function () { if (!document.hidden && state.spot) showCam(); }, 4 * 60 * 1000);   // the camera still refreshes on its own
+
+  /* refresh when the page is opened again or brought back to the front */
+  window.addEventListener('pageshow', function (ev) { if (ev.persisted) load(); });
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && !state.loading && Date.now() - state.lastLoad > STALE_MS) load();
+  });
+  window.addEventListener('online', function () { if (!state.data && !state.loading) load(); });
+  window.addEventListener('hashchange', function () {
+    var sp = readRoute() || HOME_SPOT;
+    if (!sameSpot(sp, state.spot)) choose(sp, true);
+  });
+
+  var lastW = window.innerWidth, timer = 0;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth === lastW) return;
+    lastW = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(function () { if (state.data) { renderDays(state.data, state.days || []); renderRange(); } }, 150);
+  });
+
+  load();
+}
+init();
+})();
+</script>
+</body>
+</html>
